@@ -40,12 +40,12 @@ https://greensoutherners.org/contact-us
 - [One Sentinel-2 pass a month over the whole stretch, October 2025 to October 2026](https://greensoutherners.github.io/website-components/embed/lapse.html?src=assets/posts/litani/timeline/frames.json), height 1080 px, at most 85% of the screen
 - [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=litani&places=62281,62284,63379,63383,71166,71364,71367,71371,71377,71381,71391,71394,72276,73116,73143,73151,73167,73228,73230,73232,73256,73293), height 940 px, at most 85% of the screen
 - [A year of land cover, video (Sentinel-2 L2A scene classification)](https://greensoutherners.github.io/website-components/assets/posts/litani/land-cover-2025-10-to-2026-10.mp4)
+- [The valley down to the Litani, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-valley.jpg)
 - [The Litani River against the sun, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-sun.jpg)
 - [A willow trunk standing in the Litani, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-willow.jpg)
 - [A damselfly over the Litani, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-damselfly.jpg)
 - [Reeds in the Litani's current, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-reeds.jpg)
 - [A frog in the Litani's shallows, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-frog.jpg)
-- [Trees along the Litani's bank, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-banks.jpg)
 
 Embed codes for each are on the [catalogue page](https://greensoutherners.github.io/website-components/). Add
 `embed/host.js` once to a page that holds the frames so that each takes the height of what it shows.
