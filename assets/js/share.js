@@ -90,7 +90,8 @@ export function embedCode({ src, title, height = 600, link, date }) {
   const named = title ? `${title}, by ${ORG.name}` : `By ${ORG.name}`;
   return (
     `<iframe src="${esc(published(src))}" title="${esc(named)}" width="100%" height="${hpx}" ` +
-    `style="width:100%;height:${hpx}px;border:0;display:block" loading="lazy" ` +
+    // never taller than the reader's screen: a picture card fits itself to the frame it is given
+    `style="width:100%;height:${hpx}px;height:min(${hpx}px,85vh);border:0;display:block" loading="lazy" ` +
     `allow="fullscreen; clipboard-write; web-share" allowfullscreen></iframe>\n` +
     `<p style="margin:6px 0 0;font:13px/1.5 system-ui,sans-serif;color:#55544f">` +
     `${title ? `${esc(title)}. ` : ''}Source: <a href="${ORG.url}">${ORG.name}</a>, ` +

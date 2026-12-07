@@ -94,6 +94,34 @@ function reportHeight() {
   return send;
 }
 
+/* ------------------------------------------------------------------ fit */
+
+/**
+ * A picture card in a frame of fixed height (a post's frame): the picture, a
+ * swipe or a time-lapse, takes the height the frame has left once the title,
+ * the buttons and the notes have theirs, and keeps its shape, so the whole card
+ * is seen at once and nothing is cut (the data owner, 2026-12-08: the player's
+ * buttons fell below the frame). The rest of the card does not depend on the
+ * picture's size, so the measure settles at once.
+ */
+function fitPictures() {
+  const root = document.querySelector('.embed-root');
+  if (!root) return;
+  const html = document.documentElement;
+  const apply = () => {
+    const picture = root.querySelector('.lapse-stage, .swipe');
+    if (!picture) return;
+    const bottom = root.getBoundingClientRect().bottom + window.scrollY +
+      (parseFloat(getComputedStyle(document.body).paddingBottom) || 0);
+    const others = bottom - picture.getBoundingClientRect().height;
+    const value = `${Math.max(220, Math.floor(window.innerHeight - others - 4))}px`;
+    if (html.style.getPropertyValue('--fit-h') !== value) html.style.setProperty('--fit-h', value);
+  };
+  new ResizeObserver(apply).observe(root);
+  window.addEventListener('resize', apply);
+  apply();
+}
+
 /* ------------------------------------------------------------------ frame */
 
 /**
@@ -166,6 +194,7 @@ export async function embed(kind) {
     const builders = { chart, map: mapWidget, stat: statWidget, compare, pair: pairWidget, lanes: lanesWidget, explore, lapse: lapseWidget };
     const build = builders[kind] || chart;
     await build({ mount, query, meta: metaPayload });
+    fitPictures();
     send();
   } catch (err) {
     fill(mount, failure(err));
@@ -711,7 +740,7 @@ async function pairSet({ mount, query, metaPayload, set }) {
   const chips = items.map((p, i) =>
     el('button', { type: 'button', class: 'chip', 'aria-pressed': i === start ? 'true' : 'false', text: p.label, onclick: () => show(i) })
   );
-  const bar = el('div', { class: 'chips', role: 'group', 'aria-label': 'Pictures', style: 'margin-bottom:10px' }, [
+  const bar = el('div', { class: 'chips pair-set-chips', role: 'group', 'aria-label': 'Pictures', style: 'margin-bottom:10px' }, [
     el('span', { class: 'card-note', style: 'margin:0 4px 0 0;align-self:center', text: `${items.length} pictures, choose one:` }),
     ...chips,
   ]);

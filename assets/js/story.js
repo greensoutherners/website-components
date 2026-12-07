@@ -249,6 +249,11 @@ export async function storyPage({ embed = false, slug = null } = {}) {
           const pcod = ds.value(r, 'municipality');
           if (pcod) counts[pcod] = (counts[pcod] || 0) + ds.weight(r);
         }
+        // Land an order names through the town beside it takes that town's
+        // shade (Hamra with Yohmor); no count moves.
+        for (const [land, town] of Object.entries((story.shade_with || {})[k.code] || {})) {
+          if (counts[town] && !counts[land]) counts[land] = counts[town];
+        }
         perPcod[k.code] = counts;
         // Shaded against the kind's busiest municipality on any day, so a
         // step's dates move the shading and never its scale.

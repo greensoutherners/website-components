@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-18T19:55:04+00:00",
+ "generated_at": "2026-12-07T22:15:18+00:00",
  "source": "Green Southerners - South Lebanon OSINT corpus",
  "war_start": "2023-10-08",
  "published_from": "2026-03-01",
@@ -195,7 +195,7 @@
  "files": {
   "stats/fires.json": 7500,
   "stats/phosphorus.json": 3862,
-  "stats/displacement.json": 4227,
+  "stats/displacement.json": 4157,
   "stats/detonations.json": 5488,
   "villages.json": 10719,
   "geo/lebanon.geojson": 20665,

@@ -1086,9 +1086,19 @@ body.embed.standalone .embed-root { max-width: 1100px; margin: 0 auto; }
   * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
 
-/* In a post the pictures take most of the frame: the frame is made tall for them. */
+/* In a frame the picture takes the height the frame has left once the title, the
+   buttons and the notes have theirs (--fit-h, measured by embed.js), and keeps its
+   shape: it narrows rather than being cropped or pushing the buttons out of the frame. */
 body.embed .swipe,
-body.embed .lapse-stage { max-height: 90vh; }
-/* A tall picture in a post: the frame is as tall as the post's frame allows
-   once the title, the button and the note have their room. */
-body.embed .swipe.swipe-shaped { --swipe-h: calc(100vh - 290px); max-height: var(--swipe-h); }
+body.embed .lapse-stage { max-height: var(--fit-h, 90vh); }
+body.embed .lapse-stage,
+body.embed .swipe:not(.swipe-shaped) { width: min(100%, var(--fit-h, 90vh)); }
+body.embed .swipe.swipe-shaped { --swipe-h: var(--fit-h, calc(100vh - 290px)); max-height: var(--swipe-h); }
+/* the player's buttons under its picture, never so narrow that they wrap */
+body.embed .lapse-bar { width: min(100%, max(var(--fit-h, 100%), 480px)); margin-inline: auto; }
+/* A picture set on a phone: its buttons on one row that scrolls sideways, so the
+   picture keeps the height and the frame is not taller than the screen. */
+@media (max-width: 640px) {
+  body.embed .pair-set-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+  body.embed .pair-set-chips > * { flex: 0 0 auto; }
+}

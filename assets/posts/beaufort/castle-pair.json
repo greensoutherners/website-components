@@ -1,20 +1,27 @@
 {
  "town": "Beaufort Castle",
- "before": "assets/posts/beaufort/castle-2023-07-27.jpg",
- "after": "assets/posts/beaufort/castle-2026-09-03.jpg",
+ "before": "assets/posts/beaufort/castle-wide-2023-07-27.jpg",
+ "after": "assets/posts/beaufort/castle-wide-2026-09-03.jpg",
+ "before_marked": "assets/posts/beaufort/castle-wide-2023-07-27-marked.jpg",
+ "after_marked": "assets/posts/beaufort/castle-wide-2026-09-03-marked.jpg",
+ "marked_label": "the ring",
+ "aspect": [
+  1600,
+  1611
+ ],
  "before_label": "2023-07-27",
  "before_kind": "captured",
  "after_label": "2026-09-03",
  "after_kind": "captured",
- "before_source": "Esri World Imagery (GeoEye-1), 27 July 2023",
+ "before_source": "Esri World Imagery (Maxar), 27 July 2023",
  "after_source": "OnGeo Intelligence, 0.3 m",
  "bounds": [
-  35.53056,
-  33.323589,
-  35.53314,
-  33.325031
+  35.527765,
+  33.320873,
+  35.535935,
+  33.327747
  ],
- "ground_m": 240,
- "note": "Taken from different angles: compare the walls and the ground, not the shadows.",
+ "ground_m": 760,
+ "note": "Taken from different angles: compare the walls and the ground, not the shadows. The red dashed line is printed on the 2026 picture as it was supplied.",
  "link": "https://greensoutherners.github.io/website-components/platform.html?focus=beaufort&places=63379,63383,71113,71166,71364,71367,71371,71377,71394,73146,73151,73167,73230"
 }
