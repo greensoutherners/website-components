@@ -147,6 +147,11 @@ export async function platformPage({ embed = false } = {}) {
     load('studio/index.json').catch(() => ({ labels: [], towns: [] })),
     geo('alr_regions').catch(none),
   ]);
+  // An investigation's own places the gazetteer has no town for, named on the
+  // map like any village (its story's `names`).
+  const storyNames = query.focus && FOCUS[query.focus]
+    ? await load(`stories/${query.focus}.json`).then((s) => s.names || []).catch(() => [])
+    : [];
   const sets = {};
   await Promise.all(KINDS.map(async (k) => (sets[k.code] = await dataset(k.slug))));
 
@@ -182,7 +187,7 @@ export async function platformPage({ embed = false } = {}) {
   const locked = embed && wanted.length > 0;
   // The municipalities a view is about (an investigation's own places): every
   // record outside them is left out, and the rest of the map fades.
-  const keep = (query.places || '62281,62284,63379,63383,71113,71166,71364,71367,71371,71377,71381,71391,71394,72276,73116,73143,73146,73151,73159,73167,73228,73230,73232,73256,73293').split(',').filter((x) => places.has(x));
+  const keep = (query.places || '62281,62284,63379,63383,71113,71166,71364,71367,71371,71377,71381,71391,71394,72276,73116,73143,73146,73151,73167,73228,73230,73232,73256,73293').split(',').filter((x) => places.has(x));
   // An old address may still carry `id=`: a record is never opened here, so
   // it is read as nothing and drops out when the page rewrites the address.
   const state = {
@@ -250,6 +255,7 @@ export async function platformPage({ embed = false } = {}) {
     base: state.base,
     terrain: state.terrain,
     cooperative: embed,
+    names: storyNames.filter((n) => !keep.length || keep.includes(n.pcod)),
   });
   const { map } = handle;
   if (new URLSearchParams(location.search).has('debug')) window.__db = { handle, state, sets, view: () => view };

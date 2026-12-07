@@ -122,6 +122,8 @@ export async function storyPage({ embed = false, slug = null } = {}) {
     base: first.base || 'light',
     terrain: Boolean(first.terrain),
     cooperative: embed,
+    // the places on the story's ground the gazetteer has no town for, named like any village
+    names: story.names || [],
   });
   const { map } = handle;
   if (new URLSearchParams(location.search).has('debug')) window.__st = { handle, story };

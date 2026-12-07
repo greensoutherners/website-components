@@ -16,6 +16,12 @@
  "before_source": "Copernicus Sentinel-2 (ESA)",
  "after_source": "Copernicus Sentinel-2 (ESA)",
  "ground_m": 4030,
- "note": "Yellow boxes: where the ground changed between the two passes.",
- "link": "https://greensoutherners.github.io/website-components/investigations/litani.html"
+ "note": "Yellow boxes: where the ground changed between the two passes. Blue: the Litani River.",
+ "link": "https://greensoutherners.github.io/website-components/investigations/litani.html",
+ "bounds": [
+  35.473168,
+  33.2720024,
+  35.516484,
+  33.3363617
+ ]
 }

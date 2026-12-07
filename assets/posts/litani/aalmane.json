@@ -17,5 +17,11 @@
  "after_source": "Copernicus Sentinel-2 (ESA)",
  "ground_m": 1010,
  "note": "Yellow boxes: where the ground changed between the two passes.",
- "link": "https://greensoutherners.github.io/website-components/investigations/litani.html"
+ "link": "https://greensoutherners.github.io/website-components/investigations/litani.html",
+ "bounds": [
+  35.4687914,
+  33.2906918,
+  35.4796466,
+  33.3068215
+ ]
 }

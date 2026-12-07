@@ -313,6 +313,8 @@ function hillshade(c) {
  * `overlay(fn)` registers a function that adds layers, run now and again after
  * every base-map switch. `setBase('light' | 'satellite')` and
  * `setTerrain(on)` change the ground; both keep the camera where it is.
+ * `names` adds places the gazetteer has no town for ({name, lon, lat}),
+ * written as a village with records is.
  */
 export async function glMap(el, {
   bounds = SOUTH_LL,
@@ -322,6 +324,7 @@ export async function glMap(el, {
   interactive = true,
   labels = true,
   camera = null,
+  names = [],
 } = {}) {
   // Everything the ground needs is fetched before the map exists, so its first
   // load cannot fire before the handlers below are listening.
@@ -386,7 +389,11 @@ export async function glMap(el, {
         geometry: f.geometry,
         properties: { id: f.properties.id, name: f.properties.name, held: n > 0 ? 1 : 0, rank: -n },
       };
-    }),
+    }).concat((names || []).map((p) => ({
+      type: 'Feature',
+      geometry: { type: 'Point', coordinates: [p.lon, p.lat] },
+      properties: { id: `name-${p.pcod || p.name}`, name: p.name, held: 1, rank: 0 },
+    }))),
   };
 
   function installGround() {

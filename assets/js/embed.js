@@ -693,8 +693,9 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
 }
 
 /**
- * A set of pairs (`{title, pairs: [{label, src}]}`): one frame with a list to
- * choose the picture from, each pair drawn as a single pair is.
+ * A set of pairs (`{title, pairs: [{label, src}]}`): one frame with every
+ * picture named on a button above it (a drop-down hid all but the first; the
+ * data owner, 2026-12-07), each pair drawn as a single pair is.
  */
 async function pairSet({ mount, query, metaPayload, set }) {
   const items = set.pairs.filter((p) => /^assets\/posts\/[a-z0-9/_-]+\.json$/.test(String(p.src || '')));
@@ -707,8 +708,13 @@ async function pairSet({ mount, query, metaPayload, set }) {
     return r.json();
   });
   const start = Math.max(0, Math.min(items.length - 1, Number(query.i || 0) || 0));
-  const select = el('select', { class: 'lapse-speed', 'aria-label': 'Picture' });
-  items.forEach((p, i) => select.append(el('option', { value: String(i), text: p.label, selected: i === start })));
+  const chips = items.map((p, i) =>
+    el('button', { type: 'button', class: 'chip', 'aria-pressed': i === start ? 'true' : 'false', text: p.label, onclick: () => show(i) })
+  );
+  const bar = el('div', { class: 'chips', role: 'group', 'aria-label': 'Pictures', style: 'margin-bottom:10px' }, [
+    el('span', { class: 'card-note', style: 'margin:0 4px 0 0;align-self:center', text: `${items.length} pictures, choose one:` }),
+    ...chips,
+  ]);
   const host = el('div');
   const note = el('p', { class: 'card-note', style: 'margin-top:8px' });
   fill(
@@ -716,7 +722,7 @@ async function pairSet({ mount, query, metaPayload, set }) {
     frame({
       title: query.title || set.title,
       subtitle: query.subtitle || '',
-      body: [el('div', { class: 'swipe-bar', style: 'margin-bottom:8px' }, [select]), host, note],
+      body: [bar, host, note],
       credit: creditLine(metaPayload),
       link: set.link || SITE,
       share: { height: 1080 },
@@ -725,6 +731,7 @@ async function pairSet({ mount, query, metaPayload, set }) {
   let token = 0;
   async function show(i) {
     const mine = ++token;
+    chips.forEach((c, j) => c.setAttribute('aria-pressed', j === i ? 'true' : 'false'));
     const pair = await load(items[i]);
     if (mine !== token) return;
     host.replaceChildren();
@@ -732,7 +739,6 @@ async function pairSet({ mount, query, metaPayload, set }) {
     note.textContent = `${dateLabel(pair.before_label)} and ${dateLabel(pair.after_label)}. Drag the handle. ` +
       `Earlier: ${pair.before_source}. Later: ${pair.after_source}.` + (pair.note ? ` ${pair.note}` : '');
   }
-  select.addEventListener('change', () => show(Number(select.value)));
   await show(start);
 }
 
