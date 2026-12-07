@@ -16,6 +16,8 @@ https://greensoutherners.org/contact-us
 
 - [The investigation, step by step on the map](https://greensoutherners.github.io/website-components/embed/story.html?story=beaufort), height 880 px
 - [Beaufort Castle in 3D](https://greensoutherners.github.io/website-components/embed/castle3d.html), height 620 px
+- [The sites of destruction round the castle on Sentinel-2, February and November 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/sites.json), height 1040 px
+- [The castle, 28 July and 2 August 2026: the night of 31 July on Sentinel-2](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/night-0731.json), height 1000 px
 - [The castle from above, July 2023 and September 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/castle-pair.json), height 1040 px
 - [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=beaufort&places=71113,71166,71367,71377,71394,73146,73151,73159,73167,73228,73230,73232), height 940 px
 - [Arnoun from above, 3 September 2026 (OnGeo Intelligence, 0.3 m)](https://greensoutherners.github.io/website-components/assets/posts/beaufort/arnoun-2026-09-03.jpg)

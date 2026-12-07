@@ -1,0 +1,27 @@
+{
+ "town": "The sites round Beaufort Castle",
+ "before": "assets/posts/beaufort/sites-2026-02-28.jpg",
+ "after": "assets/posts/beaufort/sites-2026-11-30.jpg",
+ "before_marked": "assets/posts/beaufort/sites-2026-02-28-marked.jpg",
+ "after_marked": "assets/posts/beaufort/sites-2026-11-30-marked.jpg",
+ "marked_label": "the outlines",
+ "aspect": [
+  1600,
+  1666
+ ],
+ "before_label": "2026-02-28",
+ "before_kind": "captured",
+ "after_label": "2026-11-30",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
+ "after_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
+ "bounds": [
+  35.454137,
+  33.283715,
+  35.568694,
+  33.383349
+ ],
+ "ground_m": 10650,
+ "note": "Yellow: the sites where Sentinel-2 saw buildings brought down after the war began. Violet: the two scars of pale ground left beside the castle between 28 July and 2 August 2026. Hide the outlines with the button to read the ground underneath. The flat grey corners lie outside the six town frames searched.",
+ "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html"
+}

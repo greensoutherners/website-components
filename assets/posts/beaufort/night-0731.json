@@ -1,0 +1,27 @@
+{
+ "town": "The castle, 28 July and 2 August 2026",
+ "before": "assets/posts/beaufort/night-0731-2026-07-28.jpg",
+ "after": "assets/posts/beaufort/night-0731-2026-08-02.jpg",
+ "before_marked": "assets/posts/beaufort/night-0731-2026-07-28-marked.jpg",
+ "after_marked": "assets/posts/beaufort/night-0731-2026-08-02-marked.jpg",
+ "marked_label": "the outlines",
+ "aspect": [
+  1600,
+  1464
+ ],
+ "before_label": "2026-07-28",
+ "before_kind": "captured",
+ "after_label": "2026-08-02",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
+ "after_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
+ "bounds": [
+  35.493,
+  33.3,
+  35.561,
+  33.352
+ ],
+ "ground_m": 6320,
+ "note": "The outlines are the two scars of ground that turned pale between the two passes and were still pale on 30 November 2026; the night of 31 July lies between them.",
+ "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html"
+}
