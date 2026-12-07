@@ -1,0 +1,28 @@
+{
+ "beaufort-castle-view.jpg": {
+  "caption": "Beaufort Castle in 2006, its ramparts above the valley",
+  "author": "Julien Harneis from Conakry, Guinea",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:View_from_Beaufort_Castle,_Lebanon,_2006.jpg",
+  "date_taken": "2006-09-21",
+  "place": "Beaufort Castle (Qal'at al-Shqif), above Arnoun, Nabatieh District; camera GPS 33.3283 N, 35.5409 E",
+  "size": [
+   1800,
+   1197
+  ]
+ },
+ "litani-qasmiyeh.jpg": {
+  "caption": "The Litani, here called the Qasmiyeh, between its reed banks near Tyre",
+  "author": "مهاالغد",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85%D9%8A%D8%A9.jpg",
+  "date_taken": "2022-06-03",
+  "place": "Litani River (locally the Qasimiyah River) in the Tyre area, South Lebanon",
+  "size": [
+   1800,
+   1350
+  ]
+ }
+}
