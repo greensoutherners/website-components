@@ -1189,7 +1189,12 @@ export async function platformPage({ embed = false } = {}) {
       props.name_ar ? el('p', { class: 'db-card-ar', lang: 'ar', dir: 'rtl', text: props.name_ar }) : null,
       blocks.length
         ? el('div', { class: 'db-sums' }, blocks)
-        : el('p', { class: 'db-note', text: 'No record in the categories shown names this municipality in these dates.' }),
+        : el('p', {
+            class: 'db-note',
+            text: here.length
+              ? 'No record in the categories shown names this municipality in these dates.'
+              : 'No record in the categories shown names this municipality or a town in it in these dates. Each record is counted under the town it names, so one placed on this land that names a town beside it is counted there.',
+          }),
       here.length
         ? el('div', { class: 'db-place-towns' }, [
             el('span', { class: 'db-label', text: here.length === 1 ? 'Its town' : 'Its towns' }),

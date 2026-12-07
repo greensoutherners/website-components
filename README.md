@@ -33,6 +33,9 @@ https://greensoutherners.org/contact-us
 - [West, past Zawtar, October 2025 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/zawtar.json), height 1040 px
 - [Aalmane, October 2025 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/aalmane.json), height 1040 px
 - [West to Qaaqaait al-Jisr: Zawtar El Gharbiyeh, Froun, Marnba and Kfar Sir, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/qaaqaiyet.json), height 1040 px
+- [Demachqiyeh and Mazraat Tamra, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/demachqiyeh.json), height 1040 px
+- [Hamra, between Yohmor and Zawtar El Sharqiyeh, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/hamra.json), height 1040 px
+- [Aalmane, on the south bank, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/aalmane-land.json), height 1040 px
 - [Land cover, Zawtar El Gharbiyeh to Deir Mimas, 21 October 2025 and 23 October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/land-cover.json), height 900 px
 - [One Sentinel-2 pass a month over the whole stretch, October 2025 to October 2026](https://greensoutherners.github.io/website-components/embed/lapse.html?src=assets/posts/litani/timeline/frames.json), height 1080 px
 - [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=litani&river=1&places=62281,62284,63379,63383,71166,71364,71367,71371,71377,71381,71391,71394,72276,73116,73143,73151,73167,73228,73230,73232,73256,73293), height 940 px

@@ -1,0 +1,27 @@
+{
+ "town": "Demachqiyeh and Mazraat Tamra",
+ "before": "assets/posts/litani/demachqiyeh-2023-09-27.jpg",
+ "after": "assets/posts/litani/demachqiyeh-2026-10-23.jpg",
+ "before_marked": "assets/posts/litani/demachqiyeh-2023-09-27-marked.jpg",
+ "after_marked": "assets/posts/litani/demachqiyeh-2026-10-23-marked.jpg",
+ "marked_label": "the outlines",
+ "aspect": [
+  1600,
+  2144
+ ],
+ "before_label": "2023-09-27",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem, the last clear pass before 8 October 2023",
+ "after_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
+ "bounds": [
+  35.5307721,
+  33.3460984,
+  35.5640679,
+  33.3833616
+ ],
+ "ground_m": 3100,
+ "note": "The white line draws the municipality as the UN OCHA boundaries release it. The orange lines draw the ground that burned in the 2026 war, measured on Sentinel-2. The sun is lower in late October than in late September, so the gorge's shadows are longer in the later picture.",
+ "link": "https://greensoutherners.github.io/website-components/investigations/litani.html"
+}
