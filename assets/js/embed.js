@@ -644,6 +644,10 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
     if (!r.ok) throw new Error(`${src}: ${r.status}`);
     return r.json();
   });
+  if (Array.isArray(pair.pairs)) {
+    await pairSet({ mount, query, metaPayload, set: pair });
+    return;
+  }
   const host = el('div');
   // Outlined pictures, where the pair has them: shown first (marked=0 starts
   // on the plain pictures), with a button to hide them and read the ground.
@@ -656,9 +660,10 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
   fill(
     mount,
     frame({
-      title: query.title || `${pair.town}, before and after`,
+      title: query.title || pair.title || `${pair.town}, before and after`,
       subtitle:
         query.subtitle ||
+        pair.subtitle ||
         `${dateLabel(pair.before_label)} and ${dateLabel(pair.after_label)}, about ${pair.ground_m} m across`,
       body: [
         host,
@@ -685,6 +690,50 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
     });
   }
   if (query.sweep === '1') view.sweep();
+}
+
+/**
+ * A set of pairs (`{title, pairs: [{label, src}]}`): one frame with a list to
+ * choose the picture from, each pair drawn as a single pair is.
+ */
+async function pairSet({ mount, query, metaPayload, set }) {
+  const items = set.pairs.filter((p) => /^assets\/posts\/[a-z0-9/_-]+\.json$/.test(String(p.src || '')));
+  if (!items.length) {
+    fill(mount, el('div', { class: 'error', text: 'No picture pair named.' }));
+    return;
+  }
+  const load = (p) => fetch(new URL(p.src, ROOT)).then((r) => {
+    if (!r.ok) throw new Error(`${p.src}: ${r.status}`);
+    return r.json();
+  });
+  const start = Math.max(0, Math.min(items.length - 1, Number(query.i || 0) || 0));
+  const select = el('select', { class: 'lapse-speed', 'aria-label': 'Picture' });
+  items.forEach((p, i) => select.append(el('option', { value: String(i), text: p.label, selected: i === start })));
+  const host = el('div');
+  const note = el('p', { class: 'card-note', style: 'margin-top:8px' });
+  fill(
+    mount,
+    frame({
+      title: query.title || set.title,
+      subtitle: query.subtitle || '',
+      body: [el('div', { class: 'swipe-bar', style: 'margin-bottom:8px' }, [select]), host, note],
+      credit: creditLine(metaPayload),
+      link: set.link || SITE,
+      share: { height: 1080 },
+    })
+  );
+  let token = 0;
+  async function show(i) {
+    const mine = ++token;
+    const pair = await load(items[i]);
+    if (mine !== token) return;
+    host.replaceChildren();
+    swipe(host, pair, { base: ROOT, marked: false });
+    note.textContent = `${dateLabel(pair.before_label)} and ${dateLabel(pair.after_label)}. Drag the handle. ` +
+      `Earlier: ${pair.before_source}. Later: ${pair.after_source}.` + (pair.note ? ` ${pair.note}` : '');
+  }
+  select.addEventListener('change', () => show(Number(select.value)));
+  await show(start);
 }
 
 function monthRange(first, last) {

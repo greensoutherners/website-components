@@ -1,0 +1,23 @@
+{
+ "town": "Yohmor and the castle, 3 September 2026",
+ "before": "assets/posts/beaufort/sharp/yohmor-and-the-castle-2026-09-03-before.jpg",
+ "after": "assets/posts/beaufort/sharp/yohmor-and-the-castle-2026-09-03-after.jpg",
+ "aspect": [
+  1600,
+  1537
+ ],
+ "before_label": "2023-07-27",
+ "before_kind": "captured",
+ "after_label": "2026-09-03",
+ "after_kind": "captured",
+ "before_source": "Esri World Imagery (Maxar), before the war",
+ "after_source": "OnGeo Intelligence, 0.3 m",
+ "bounds": [
+  35.502671,
+  33.301038,
+  35.535613,
+  33.327475
+ ],
+ "ground_m": 3060,
+ "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html"
+}

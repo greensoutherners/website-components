@@ -1,0 +1,54 @@
+{
+ "title": "Beaufort Castle and its villages on high-resolution pictures",
+ "pairs": [
+  {
+   "label": "Yohmor, 17 June 2026",
+   "src": "assets/posts/beaufort/sharp/yohmor-2026-06-17.json"
+  },
+  {
+   "label": "Nabatieh al-Fawqa, 5 August 2026",
+   "src": "assets/posts/beaufort/sharp/nabatieh-al-fawqa-2026-08-05.json"
+  },
+  {
+   "label": "Arnoun's hills, 27 August 2026",
+   "src": "assets/posts/beaufort/sharp/arnoun-s-hills-2026-08-27.json"
+  },
+  {
+   "label": "Arnoun, 3 September 2026",
+   "src": "assets/posts/beaufort/sharp/arnoun-2026-09-03.json"
+  },
+  {
+   "label": "Yohmor and the castle, 3 September 2026",
+   "src": "assets/posts/beaufort/sharp/yohmor-and-the-castle-2026-09-03.json"
+  },
+  {
+   "label": "Kfar Tebnit, 8 September 2026",
+   "src": "assets/posts/beaufort/sharp/kfar-tebnit-2026-09-08.json"
+  },
+  {
+   "label": "Nabatieh al-Fawqa, 8 September 2026",
+   "src": "assets/posts/beaufort/sharp/nabatieh-al-fawqa-2026-09-08.json"
+  },
+  {
+   "label": "Yohmor and the castle, 10 September 2026",
+   "src": "assets/posts/beaufort/sharp/yohmor-and-the-castle-2026-09-10.json"
+  },
+  {
+   "label": "Kfar Tebnit, 14 September 2026",
+   "src": "assets/posts/beaufort/sharp/kfar-tebnit-2026-09-14.json"
+  },
+  {
+   "label": "Kfar Tebnit and Ali at-Taher, 14 September 2026",
+   "src": "assets/posts/beaufort/sharp/kfar-tebnit-and-ali-at-taher-2026-09-14.json"
+  },
+  {
+   "label": "Zawtar El Sharqiyeh, 25 October 2026",
+   "src": "assets/posts/beaufort/sharp/zawtar-el-sharqiyeh-2026-10-25.json"
+  },
+  {
+   "label": "Hamra and Zawtar El Sharqiyeh, 25 October 2026",
+   "src": "assets/posts/beaufort/sharp/hamra-and-zawtar-el-sharqiyeh-2026-10-25.json"
+  }
+ ],
+ "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html"
+}

@@ -15,18 +15,21 @@ https://greensoutherners.org/contact-us
 **Beaufort Castle and the ground around it** ([the whole investigation](https://greensoutherners.github.io/website-components/investigations/beaufort.html))
 
 - [The investigation, step by step on the map](https://greensoutherners.github.io/website-components/embed/story.html?story=beaufort), height 880 px
-- [Beaufort Castle in 3D](https://greensoutherners.github.io/website-components/embed/castle3d.html), height 620 px
-- [The sites of destruction round the castle on Sentinel-2, February and November 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/sites.json), height 1040 px
-- [The castle, 28 July and 2 August 2026: the night of 31 July on Sentinel-2](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/night-0731.json), height 1000 px
+- [The castle and its villages on high-resolution pictures, before the war and in 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/sharp/set.json), height 1080 px
+- [The castle and its villages, November 2025 and November 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/area.json), height 1040 px
+- [The castle and its villages, every clear Sentinel-2 pass, February to November 2026](https://greensoutherners.github.io/website-components/embed/lapse.html?src=assets/posts/beaufort/timeline/frames.json), height 1000 px
+- [The castle, 28 July and 2 August 2026: the night of 31 July](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/night-0731.json), height 1000 px
 - [The castle from above, July 2023 and September 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/castle-pair.json), height 1040 px
-- [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=beaufort&places=71113,71166,71367,71377,71394,73146,73151,73159,73167,73228,73230,73232), height 940 px
-- [Arnoun from above, 3 September 2026 (OnGeo Intelligence, 0.3 m)](https://greensoutherners.github.io/website-components/assets/posts/beaufort/arnoun-2026-09-03.jpg)
+- [Beaufort Castle in 3D](https://greensoutherners.github.io/website-components/embed/castle3d.html), height 620 px
+- [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=beaufort&places=71113,71166,71364,71367,71371,71377,71394,73146,73151,73159,73167,73230), height 940 px
 - [View from Beaufort Castle, 2006 (Wikimedia Commons, CC BY-SA 2.0)](https://greensoutherners.github.io/website-components/assets/posts/photos/beaufort-castle-view.jpg)
 
 **The Litani River Basin** ([the whole investigation](https://greensoutherners.github.io/website-components/investigations/litani.html))
 
 - [The investigation, step by step on the map](https://greensoutherners.github.io/website-components/embed/story.html?story=litani), height 880 px
+- [Yohmor, Hamra and Zawtar on high-resolution pictures, before the war and in 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/beaufort/sharp/river.json), height 1080 px
 - [The whole stretch, Al-Qlaiaah to Kfar Sir, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/river-wide.json), height 1000 px
+- [Vegetation lost, year on year: October 2024 to October 2025 and October 2025 to October 2026 (ArcGIS Living Atlas)](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/vegetation-change.json), height 780 px
 - [Upstream: Kfar Tebnit, Arnoun, Al-Qlaiaah and Deir Mimas, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/upstream.json), height 1040 px
 - [Deir Mimas, Yohmor and Arnoun, below Beaufort Castle, October 2025 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/beaufort-side.json), height 1040 px
 - [The south bank: Deir Siryan, Et Taibeh and Aalmane, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/south-bank.json), height 1040 px

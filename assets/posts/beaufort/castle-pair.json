@@ -6,8 +6,8 @@
  "before_kind": "captured",
  "after_label": "2026-09-03",
  "after_kind": "captured",
- "before_source": "Esri World Imagery Wayback (release of 24 September 2026), GeoEye-1 picture of 27 July 2023",
- "after_source": "OnGeo Intelligence, picture of Arnoun of 3 September 2026, 0.3 m",
+ "before_source": "Esri World Imagery (GeoEye-1), 27 July 2023",
+ "after_source": "OnGeo Intelligence, 0.3 m",
  "bounds": [
   35.53056,
   33.323589,
@@ -15,6 +15,6 @@
   33.325031
  ],
  "ground_m": 240,
- "note": "The two were taken from different angles, five weeks apart in the season, so the cliff and the walls lean differently and the shadows fall elsewhere: compare the walls and the ground, not the shadows.",
- "link": "https://greensoutherners.github.io/website-components/platform.html?focus=beaufort&places=71113,71166,71367,71377,71394,73146,73151,73159,73167,73228,73230,73232"
+ "note": "Taken from different angles: compare the walls and the ground, not the shadows.",
+ "link": "https://greensoutherners.github.io/website-components/platform.html?focus=beaufort&places=71113,71166,71364,71367,71371,71377,71394,73146,73151,73159,73167,73230"
 }

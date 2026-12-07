@@ -13,9 +13,9 @@
  "before_kind": "captured",
  "after_label": "2026-10-23",
  "after_kind": "captured",
- "before_source": "Copernicus Sentinel-2 L2A, true colour, 10 m (Copernicus Browser)",
- "after_source": "the same",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
  "ground_m": 1010,
- "note": "The yellow boxes mark places where Green Southerners read a change in the ground between the two passes.",
+ "note": "Yellow boxes: where the ground changed between the two passes.",
  "link": "https://greensoutherners.github.io/website-components/investigations/litani.html"
 }

@@ -1080,6 +1080,15 @@ export function riverLayer(handle, data, { fonts = null } = {}) {
 }
 
 /** Beaufort castle's footprint and name, from OpenStreetMap. */
+/**
+ * Beaufort Castle, drawn to be found at once (the data owner, 2026-12-07:
+ * highlight the castle and show it clearly on the maps): its own outline in
+ * white over a dark casing, a ring round it about 150 m out on the ground
+ * (never under a few pixels, so it reads from afar too), and its name in bold.
+ * It is drawn above every other layer, the town names included, and brought
+ * back to the top each time it is shown, since layers a page adds later would
+ * otherwise cover it.
+ */
 export function landmarksLayer(handle, data) {
   const { map, kind } = handle;
   const state = { on: false };
@@ -1087,6 +1096,11 @@ export function landmarksLayer(handle, data) {
     type: 'FeatureCollection',
     features: data.features.map((f) => ({ type: 'Feature', properties: f.properties, geometry: { type: 'Point', coordinates: centroid(f.geometry) } })),
   };
+  const ids = ['landmarks-fill', 'landmarks-case', 'landmarks-line', 'landmarks-ring-case', 'landmarks-ring', 'landmarks-dot', 'landmarks-name'];
+  // The ring's radius in pixels, about 150 m on the ground from zoom 14, and
+  // never smaller than 11 px below it.
+  const ring = ['interpolate', ['linear'], ['zoom'], 9, 11, 12, 13, 13, 19, 14, 36, 15, 72, 16, 120, 18, 260];
+  const vis = () => (state.on ? 'visible' : 'none');
   function install() {
     add(map, 'landmarks', { type: 'geojson', data });
     add(map, 'landmark-points', { type: 'geojson', data: points });
@@ -1094,37 +1108,73 @@ export function landmarksLayer(handle, data) {
       id: 'landmarks-fill',
       type: 'fill',
       source: 'landmarks',
-      layout: { visibility: state.on ? 'visible' : 'none' },
-      paint: { 'fill-color': '#2b2a28', 'fill-opacity': 0.55 },
+      layout: { visibility: vis() },
+      paint: { 'fill-color': '#ffffff', 'fill-opacity': ['interpolate', ['linear'], ['zoom'], 12, 0.7, 15, 0.14] },
+    });
+    layer(map, {
+      id: 'landmarks-case',
+      type: 'line',
+      source: 'landmarks',
+      layout: { visibility: vis(), 'line-join': 'round' },
+      paint: { 'line-color': '#1f2220', 'line-width': 4.5, 'line-opacity': 0.85 },
+    });
+    layer(map, {
+      id: 'landmarks-line',
+      type: 'line',
+      source: 'landmarks',
+      layout: { visibility: vis(), 'line-join': 'round' },
+      paint: { 'line-color': '#ffffff', 'line-width': 2 },
+    });
+    layer(map, {
+      id: 'landmarks-ring-case',
+      type: 'circle',
+      source: 'landmark-points',
+      layout: { visibility: vis() },
+      paint: { 'circle-radius': ring, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': '#1f2220', 'circle-stroke-width': 5.5, 'circle-stroke-opacity': 0.8, 'circle-pitch-alignment': 'viewport' },
+    });
+    layer(map, {
+      id: 'landmarks-ring',
+      type: 'circle',
+      source: 'landmark-points',
+      layout: { visibility: vis() },
+      paint: { 'circle-radius': ring, 'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2.8, 'circle-pitch-alignment': 'viewport' },
     });
     layer(map, {
       id: 'landmarks-dot',
       type: 'circle',
       source: 'landmark-points',
-      layout: { visibility: state.on ? 'visible' : 'none' },
-      paint: { 'circle-radius': 4.5, 'circle-color': '#2b2a28', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 1.5 },
+      maxzoom: 13.5,
+      layout: { visibility: vis() },
+      paint: { 'circle-radius': 4, 'circle-color': '#1f2220', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 1.8 },
     });
     layer(map, {
       id: 'landmarks-name',
       type: 'symbol',
       source: 'landmark-points',
       layout: {
-        visibility: state.on ? 'visible' : 'none',
+        visibility: vis(),
         'text-field': ['get', 'name'],
-        'text-font': kind === 'mapbox' ? ['DIN Pro Medium', 'Arial Unicode MS Regular'] : ['Noto Sans Regular'],
-        'text-size': 12.5,
-        'text-offset': [0, 1.2],
-        'text-anchor': 'top',
+        'text-font': kind === 'mapbox' ? ['DIN Pro Bold', 'Arial Unicode MS Bold'] : ['Noto Sans Bold'],
+        'text-size': ['interpolate', ['linear'], ['zoom'], 10, 14, 14, 17],
+        // just outside the ring, which grows with the zoom
+        'text-radial-offset': ['interpolate', ['linear'], ['zoom'], 9, 1.1, 12, 1.15, 13, 1.45, 14, 2.4, 15, 4.5, 16, 7.4, 18, 15.6],
+        'text-variable-anchor': ['left', 'top', 'right', 'bottom'],
         'text-allow-overlap': true,
+        'text-ignore-placement': true,
+        'symbol-z-order': 'source',
       },
-      paint: { 'text-color': '#1f2220', 'text-halo-color': 'rgba(255,255,255,0.95)', 'text-halo-width': 1.6 },
+      paint: { 'text-color': '#ffffff', 'text-halo-color': 'rgba(20,20,18,0.92)', 'text-halo-width': 2.2 },
     });
   }
-  handle.overlay(install);
+  handle.overlay(install, { top: true });
+  function raise() {
+    for (const id of ids) if (map.getLayer(id)) map.moveLayer(id);
+  }
   return {
     show(on) {
       state.on = Boolean(on);
-      visibility(map, ['landmarks-fill', 'landmarks-dot', 'landmarks-name'], state.on);
+      visibility(map, ids, state.on);
+      if (state.on) raise();
     },
     get on() {
       return state.on;

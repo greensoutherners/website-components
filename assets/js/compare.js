@@ -68,14 +68,17 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true } = {}) {
     'aria-valuemax': '100',
   }, [el('span', { class: 'grip' })]);
 
+  // A side is a day (captured, or an archive's release), or a period a change
+  // map covers: then the pair names it itself (before_text, after_text).
+  const kindWord = (kind, fallback) => (kind === 'period' ? 'change over the period' : kind === 'release' ? 'archive release' : kind === 'captured' ? 'captured' : fallback);
   const labels = el('div', { class: 'swipe-labels' }, [
     el('span', { class: 'before' }, [
-      el('b', { text: dateLabel(pair.before_label) }),
-      el('i', { text: pair.before_kind === 'release' ? 'archive release' : 'captured' }),
+      el('b', { text: pair.before_text || dateLabel(pair.before_label) }),
+      el('i', { text: kindWord(pair.before_kind, 'captured') }),
     ]),
     el('span', { class: 'after' }, [
-      el('b', { text: dateLabel(pair.after_label) }),
-      el('i', { text: pair.after_kind === 'captured' ? 'captured' : 'archive release' }),
+      el('b', { text: pair.after_text || dateLabel(pair.after_label) }),
+      el('i', { text: kindWord(pair.after_kind, 'archive release') }),
     ]),
   ]);
 

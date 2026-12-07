@@ -13,8 +13,8 @@
  "before_kind": "captured",
  "after_label": "2026-08-02",
  "after_kind": "captured",
- "before_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
- "after_source": "Copernicus Sentinel-2 L1C, true colour (B04, B03, B02), 10 m, through the Copernicus Data Space Ecosystem",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
  "bounds": [
   35.493,
   33.3,
@@ -22,6 +22,6 @@
   33.352
  ],
  "ground_m": 6320,
- "note": "The outlines are the two scars of ground that turned pale between the two passes and were still pale on 30 November 2026; the night of 31 July lies between them.",
+ "note": "Violet: the ground that turned pale between the two passes, still pale on 30 November 2026.",
  "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html"
 }

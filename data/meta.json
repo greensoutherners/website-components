@@ -209,9 +209,7 @@
   "geo/water.geojson": 41703,
   "geo/places.geojson": 7262,
   "geo/ecosystem.geojson": 15230,
-  "studio/215.geojson": 74296,
-  "studio/217.geojson": 66631,
-  "studio/index.json": 6434
+  "studio/index.json": 6019
  },
  "notes": [
   "No figure on this site is summed across incident types. The corpus does not collect every type of attack, so a combined total would imply a completeness it cannot claim.",
