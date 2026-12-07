@@ -86,6 +86,9 @@ body:has(.st-main) .site-foot { display: none; }
 .st-legend .mark.outline { border: 2px solid; }
 .st-legend .mark.dash { border-top: 2px dashed #2b2a28; height: 0; width: 14px; border-radius: 0; }
 .st-legend .mark.line { border-top: 3px solid #6f6a9c; height: 0; width: 14px; border-radius: 0; }
+/* the Litani: off until ticked */
+.st-legend .key-toggle { cursor: pointer; }
+.st-legend .key-toggle input { margin: 0; accent-color: #6f6a9c; }
 .st-legend .ramp-key { display: block; }
 .st-legend .ramp { display: flex; height: 8px; border-radius: 2px; overflow: hidden; margin: 4px 0 2px; }
 .st-legend .ramp span { flex: 1; }

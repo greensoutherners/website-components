@@ -19,6 +19,7 @@
   33.3708472
  ],
  "ground_m": 7970,
- "note": "Late October's shadows are longer than late September's: compare the ground, not the shade. Blue: the Litani River.",
- "link": "https://greensoutherners.github.io/website-components/investigations/litani.html"
+ "note": "Late October's shadows are longer than late September's: compare the ground, not the shade. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/investigations/litani.html",
+ "river": "assets/posts/litani/upstream-river.png"
 }

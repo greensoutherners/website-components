@@ -32,12 +32,20 @@ https://greensoutherners.org/contact-us
 - [Upstream: Kfar Tebnit, Arnoun, Al-Qlaiaah and Deir Mimas, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/upstream.json), height 1040 px, at most 85% of the screen
 - [Deir Mimas, Yohmor and Arnoun, below Beaufort Castle, October 2025 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/beaufort-side.json), height 1040 px, at most 85% of the screen
 - [The south bank: Deir Siryan, Et Taibeh and Aalmane, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/south-bank.json), height 1040 px, at most 85% of the screen
+- [From Et Taibeh down to the Litani, September 2023 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/taibeh-road.json), height 1040 px, at most 85% of the screen
+- [From Et Taibeh down to the Litani, September 2023, then clear passes from February to October 2026](https://greensoutherners.github.io/website-components/embed/lapse.html?src=assets/posts/litani/taibeh-road/frames.json), height 1080 px, at most 85% of the screen
 - [West, past Zawtar, October 2025 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/zawtar.json), height 1040 px, at most 85% of the screen
 - [Aalmane, October 2025 and October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/aalmane.json), height 1040 px, at most 85% of the screen
 - [Land cover, Zawtar El Gharbiyeh to Deir Mimas, 21 October 2025 and 23 October 2026](https://greensoutherners.github.io/website-components/embed/pair.html?src=assets/posts/litani/land-cover.json), height 900 px, at most 85% of the screen
 - [One Sentinel-2 pass a month over the whole stretch, October 2025 to October 2026](https://greensoutherners.github.io/website-components/embed/lapse.html?src=assets/posts/litani/timeline/frames.json), height 1080 px, at most 85% of the screen
-- [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=litani&river=1&places=62281,62284,63379,63383,71166,71364,71367,71371,71377,71381,71391,71394,72276,73116,73143,73151,73167,73228,73230,73232,73256,73293), height 940 px, at most 85% of the screen
+- [The database, on the places of this investigation](https://greensoutherners.github.io/website-components/platform.html?embed=1&focus=litani&places=62281,62284,63379,63383,71166,71364,71367,71371,71377,71381,71391,71394,72276,73116,73143,73151,73167,73228,73230,73232,73256,73293), height 940 px, at most 85% of the screen
 - [A year of land cover, video (Sentinel-2 L2A scene classification)](https://greensoutherners.github.io/website-components/assets/posts/litani/land-cover-2025-10-to-2026-10.mp4)
+- [The Litani River against the sun, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-sun.jpg)
+- [A willow trunk standing in the Litani, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-willow.jpg)
+- [A damselfly over the Litani, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-damselfly.jpg)
+- [Reeds in the Litani's current, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-reeds.jpg)
+- [A frog in the Litani's shallows, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-frog.jpg)
+- [Trees along the Litani's bank, 6 August 2022 (photo: Green Southerners)](https://greensoutherners.github.io/website-components/assets/posts/photos/litani-2022-banks.jpg)
 
 Embed codes for each are on the [catalogue page](https://greensoutherners.github.io/website-components/). Add
 `embed/host.js` once to a page that holds the frames so that each takes the height of what it shows.
@@ -47,5 +55,5 @@ Embed codes for each are on the [catalogue page](https://greensoutherners.github
 Municipal boundaries: OCHA Lebanon, Common Operational Dataset. Imagery and burn scars: Copernicus
 Sentinel-2. Sharp imagery: OnGeo Intelligence. The Litani, water, places and Beaufort Castle:
 OpenStreetMap contributors (ODbL). Base maps: OpenFreeMap, Esri World Imagery, AWS terrain tiles.
-Photos of others: Wikimedia Commons, credited in `assets/posts/photos/credits.json`. Vendored
+Photos: Wikimedia Commons and Green Southerners, credited in `assets/posts/photos/credits.json`. Vendored
 libraries and their licences: `assets/vendor/README.md`. Code: MIT (`LICENSE`).

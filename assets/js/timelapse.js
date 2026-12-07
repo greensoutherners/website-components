@@ -19,6 +19,7 @@
  */
 
 import { dateLabel } from './data.js';
+import { riverButton } from './compare.js';
 import { el } from './ui.js';
 
 const SPEEDS = [
@@ -34,7 +35,7 @@ const PRELOAD = 4;
  *
  * `manifest` is a town's `frames.json`; `base` is the URL its frames sit under.
  */
-export function timelapse(host, manifest, { base, speed = 1000, autoplay = false } = {}) {
+export function timelapse(host, manifest, { base, speed = 1000, autoplay = false, river = false } = {}) {
   const frames = manifest.frames || [];
   if (!frames.length) return null;
 
@@ -54,6 +55,17 @@ export function timelapse(host, manifest, { base, speed = 1000, autoplay = false
   );
   images[0].classList.add('on');
   stage.append(...images);
+
+  // A sequence on the Litani carries the river as one transparent picture of
+  // the same frame (`river`), laid over every pass and hidden until the reader
+  // asks for it, so it never covers what changed along the banks.
+  const riverImg = manifest.river
+    ? el('img', { class: 'lapse-img lapse-river', src: new URL(manifest.river, base).href, alt: '', draggable: 'false' })
+    : null;
+  if (riverImg) {
+    riverImg.hidden = !river;
+    stage.append(riverImg);
+  }
 
   // A frame that names its own picture (a sequence of sharp pictures from more
   // than one provider) says whose it is under its date.
@@ -139,7 +151,12 @@ export function timelapse(host, manifest, { base, speed = 1000, autoplay = false
   host.replaceChildren(
     el('div', { class: 'lapse' }, [
       stage,
-      el('div', { class: 'lapse-bar' }, [playButton, range, speedSelect]),
+      el('div', { class: 'lapse-bar' }, [
+        playButton,
+        range,
+        speedSelect,
+        riverImg ? riverButton((on) => { riverImg.hidden = !on; }, river) : null,
+      ]),
       el('p', {
         class: 'card-note',
         // A sequence chosen by hand (one pass a month, say) says how it was chosen;

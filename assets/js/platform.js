@@ -75,7 +75,9 @@ const FOCUS = {
   beaufort: {
     camera: { center: [35.5385, 33.3205], zoom: 12.4, pitch: 52, bearing: -28 },
     terrain: true,
-    layers: { castle: true, river: true, studio: true, scars: true },
+    // The Litani is off until the reader turns it on (river=1 opens with it):
+    // over the satellite picture it hid the changes along the banks.
+    layers: { castle: true, studio: true, scars: true },
     studio: [215, 217],
   },
   litani: {
@@ -83,7 +85,7 @@ const FOCUS = {
       [35.2, 33.12],
       [35.72, 33.52],
     ],
-    layers: { river: true, scars: true },
+    layers: { scars: true },
   },
   // The land before the war, what lives on it and the water through it, with
   // the attacks of 2026 over them.

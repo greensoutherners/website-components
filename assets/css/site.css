@@ -775,9 +775,11 @@ button.btn.primary:hover { filter: brightness(1.07); }
 
 .swipe-handle:focus-visible { outline: 2px solid var(--series-1); outline-offset: 3px; }
 
+/* The dates sit at the top: at the bottom they hid the changes the pictures
+   show, which on the river pictures lie low in the frame. */
 .swipe-labels {
   position: absolute;
-  bottom: 12px;
+  top: 12px;
   left: 12px;
   right: 12px;
   display: flex;
@@ -811,6 +813,11 @@ button.btn.primary:hover { filter: brightness(1.07); }
 }
 
 .swipe-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+.swipe-bar[hidden] { display: none; }
+
+/* The Litani over a pair or a time-lapse: its own transparent picture, off
+   until the reader presses the button. */
+.swipe-river { pointer-events: none; }
 
 /* ---- the time-lapse ---- */
 
@@ -838,11 +845,13 @@ button.btn.primary:hover { filter: brightness(1.07); }
 /* The outgoing frame stays until the next is painted, so a slow frame holds
    the picture rather than flashing the background. */
 .lapse-img.on { opacity: 1; z-index: 2; }
+.lapse-img.lapse-river { opacity: 1; z-index: 2; pointer-events: none; }
+.lapse-img.lapse-river[hidden] { display: none; }
 
 .lapse-stamp {
   position: absolute;
   left: 12px;
-  bottom: 12px;
+  top: 12px;
   z-index: 3;
   background: rgba(0, 0, 0, 0.68);
   color: #fff;

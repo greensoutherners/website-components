@@ -25,7 +25,7 @@ import { el } from './ui.js';
  * `pair` is a village's `compare` entry: two image paths, two labels, and the
  * ground the frame covers.
  */
-export function swipe(host, pair, { base, startAt = 0.5, marked = true } = {}) {
+export function swipe(host, pair, { base, startAt = 0.5, marked = true, river = false } = {}) {
   const frame = el('div', { class: 'swipe' });
   // A pair may name its pictures' shape ([width, height]), so a tall picture is
   // shown whole rather than cut to the square frame.
@@ -59,6 +59,19 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true } = {}) {
   };
   showMarks(marked);
 
+  // A pair on the Litani carries the river as a picture of its own (`river`, a
+  // transparent PNG of the same frame), laid over both sides and hidden until
+  // the reader asks for it: drawn into the pictures, the blue line hid the
+  // changes along the banks.
+  const hasRiver = Boolean(pair.river);
+  const riverImg = hasRiver
+    ? el('img', { class: 'swipe-img swipe-river', src: new URL(pair.river, base).href, alt: '', draggable: 'false' })
+    : null;
+  const showRiver = (on) => {
+    if (riverImg) riverImg.hidden = !on;
+  };
+  showRiver(river);
+
   const handle = el('div', {
     class: 'swipe-handle',
     role: 'slider',
@@ -84,7 +97,7 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true } = {}) {
 
   const loading = el('div', { class: 'swipe-loading', text: 'Loading the pictures…' });
 
-  frame.append(beforeImg, ...(hasMarks ? [marks[0]] : []), afterWrap, handle, labels, loading);
+  frame.append(beforeImg, ...(hasMarks ? [marks[0]] : []), afterWrap, ...(riverImg ? [riverImg] : []), handle, labels, loading);
   host.replaceChildren(frame);
 
   let loaded = 0;
@@ -190,6 +203,8 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true } = {}) {
     sweep,
     hasMarks,
     showMarks,
+    hasRiver,
+    showRiver,
     stop() {
       stopSweep();
       set(0.5);
@@ -198,4 +213,21 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true } = {}) {
       return raf != null;
     },
   };
+}
+
+/**
+ * The button that shows or hides the Litani River over a picture (a pair or a
+ * time-lapse). It starts as `on` says, off unless a link asks for the river
+ * (`river=1`), and calls `change(on)` each time it is pressed.
+ */
+export function riverButton(change, on = false) {
+  const word = () => `${on ? 'Hide' : 'Show'} the Litani River`;
+  const button = el('button', { type: 'button', class: 'btn river-toggle', 'aria-pressed': String(on), text: word() });
+  button.addEventListener('click', () => {
+    on = !on;
+    button.setAttribute('aria-pressed', String(on));
+    button.textContent = word();
+    change(on);
+  });
+  return button;
 }

@@ -16,12 +16,13 @@
  "before_source": "Copernicus Sentinel-2 (ESA)",
  "after_source": "Copernicus Sentinel-2 (ESA)",
  "ground_m": 4030,
- "note": "Yellow boxes: where the ground changed between the two passes. Blue: the Litani River.",
+ "note": "Yellow boxes: where the ground changed between the two passes. The Litani River button under the picture draws the river in blue.",
  "link": "https://greensoutherners.github.io/website-components/investigations/litani.html",
  "bounds": [
   35.5078401,
   33.2794614,
   35.5511599,
   33.3438207
- ]
+ ],
+ "river": "assets/posts/litani/beaufort-side-river.png"
 }

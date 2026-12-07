@@ -56,7 +56,7 @@ import {
   autoScale,
 } from './maps.js';
 import { setTheme, typeRamp } from './theme.js';
-import { swipe } from './compare.js';
+import { riverButton, swipe } from './compare.js';
 import { defaultDim, explorer } from './explore.js';
 import { timelapse } from './timelapse.js';
 import { countLabel, el, failure, fill, kindNoun, params } from './ui.js';
@@ -545,6 +545,7 @@ async function lapseWidget({ mount, query, meta: metaPayload }) {
       base: new URL('./', url),
       speed: Number(query.speed) || 1000,
       autoplay: query.autoplay === '1',
+      river: query.river === '1',
     });
     return;
   }
@@ -686,6 +687,10 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
   const toggle = marked
     ? el('button', { type: 'button', class: 'btn', 'aria-pressed': String(on), text: `${on ? 'Hide' : 'Show'} ${what}` })
     : null;
+  // The Litani, where the pair carries it: hidden unless the link says river=1.
+  let view = null;
+  const river = pair.river ? riverButton((v) => view && view.showRiver(v), query.river === '1') : null;
+  const tools = [toggle, river].filter(Boolean);
   fill(
     mount,
     frame({
@@ -696,7 +701,7 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
         `${dateLabel(pair.before_label)} and ${dateLabel(pair.after_label)}, about ${pair.ground_m} m across`,
       body: [
         host,
-        toggle ? el('div', { class: 'swipe-bar' }, [toggle]) : null,
+        tools.length ? el('div', { class: 'swipe-bar' }, tools) : null,
         el('p', {
           class: 'card-note',
           style: 'margin-top:8px',
@@ -709,7 +714,7 @@ async function pairWidget({ mount, query, meta: metaPayload }) {
       share: { height: pair.aspect ? 1040 : 1080 },
     })
   );
-  const view = swipe(host, pair, { base: ROOT, marked: on });
+  view = swipe(host, pair, { base: ROOT, marked: on, river: query.river === '1' });
   if (toggle) {
     toggle.addEventListener('click', () => {
       on = !on;
@@ -746,12 +751,22 @@ async function pairSet({ mount, query, metaPayload, set }) {
   ]);
   const host = el('div');
   const note = el('p', { class: 'card-note', style: 'margin-top:8px' });
+  // One river button for the set: its choice holds from one picture to the next,
+  // and it is hidden on a picture the river does not reach.
+  let riverOn = query.river === '1';
+  let view = null;
+  const river = riverButton((v) => {
+    riverOn = v;
+    if (view) view.showRiver(v);
+  }, riverOn);
+  const tools = el('div', { class: 'swipe-bar' }, [river]);
+  tools.hidden = true;
   fill(
     mount,
     frame({
       title: query.title || set.title,
       subtitle: query.subtitle || '',
-      body: [bar, host, note],
+      body: [bar, host, tools, note],
       credit: creditLine(metaPayload),
       link: set.link || SITE,
       share: { height: 1080 },
@@ -764,7 +779,8 @@ async function pairSet({ mount, query, metaPayload, set }) {
     const pair = await load(items[i]);
     if (mine !== token) return;
     host.replaceChildren();
-    swipe(host, pair, { base: ROOT, marked: false });
+    view = swipe(host, pair, { base: ROOT, marked: false, river: riverOn });
+    tools.hidden = !view.hasRiver;
     note.textContent = `${dateLabel(pair.before_label)} and ${dateLabel(pair.after_label)}. Drag the handle. ` +
       `Earlier: ${pair.before_source}. Later: ${pair.after_source}.` + (pair.note ? ` ${pair.note}` : '');
   }

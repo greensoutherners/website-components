@@ -22,6 +22,7 @@
   33.386352
  ],
  "ground_m": 12760,
- "note": "Red: buildings destroyed. Violet: the ground that turned pale beside the castle the night of 31 July 2026. Blue: the Litani River.",
- "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html"
+ "note": "Red: buildings destroyed. Violet: the ground that turned pale beside the castle the night of 31 July 2026. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/investigations/beaufort.html",
+ "river": "assets/posts/beaufort/area-river.png"
 }

@@ -102,6 +102,9 @@ export async function storyPage({ embed = false, slug = null } = {}) {
   // A step chosen before the map is ready only moves the card; the map follows
   // once it has loaded.
   let mapReady = false;
+  // The Litani's line is off until the reader ticks it in the legend (or the
+  // link says river=1): on the river's own steps it covered the changes.
+  let riverOn = query.river === '1';
 
   /* ---------------------------------------------------------------- frame */
 
@@ -289,7 +292,7 @@ export async function storyPage({ embed = false, slug = null } = {}) {
     // says otherwise ("all" hides every change and leaves the counting area).
     const hidden = layers.studioHide === 'all' ? new Set(studio.keys) : new Set(layers.studioHide || PRIOR);
     for (const key of studio.keys) if (key !== 'counting_area') studio.hide(key, hidden.has(key));
-    litani.show(Boolean(layers.river));
+    litani.show(Boolean(layers.river) && riverOn);
     castle.show(Boolean(layers.castle));
     towns.lines(layers.lines !== false);
 
@@ -454,7 +457,14 @@ export async function storyPage({ embed = false, slug = null } = {}) {
       const c = a.color || '#c98a00';
       items.push(el('div', { class: 'key' }, [el('span', { class: 'mark area', style: `background:${c}55;box-shadow:inset 0 0 0 1.5px ${c}` }), el('span', { text: a.label || k })]));
     }
-    if (layers.river) items.push(el('div', { class: 'key' }, [el('span', { class: 'mark line' }), el('span', { text: 'the Litani River' })]));
+    if (layers.river) {
+      const tick = el('input', { type: 'checkbox', checked: riverOn, 'aria-label': 'Show the Litani River' });
+      tick.addEventListener('change', () => {
+        riverOn = tick.checked;
+        litani.show(riverOn);
+      });
+      items.push(el('label', { class: 'key key-toggle' }, [tick, el('span', { class: 'mark line' }), el('span', { text: 'the Litani River' })]));
+    }
     if (step.region) items.push(el('div', { class: 'key' }, [el('span', { class: 'mark dash' }), el('span', { text: step.region.label || 'the area counted' })]));
     fill(legendEl, items.length ? el('details', { class: 'st-legend-box', open: window.innerWidth > 700 }, [el('summary', { text: 'Legend' }), ...items]) : null);
   }
