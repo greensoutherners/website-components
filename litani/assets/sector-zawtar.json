@@ -1,0 +1,62 @@
+{
+ "town": "The River from Deir Siryan to Zawtar El Sharqiyeh",
+ "before": "assets/sector-zawtar-2025-10-21.jpg",
+ "after": "assets/sector-zawtar-2026-10-23.jpg",
+ "before_marked": "assets/sector-zawtar-2025-10-21-marked.jpg",
+ "after_marked": "assets/sector-zawtar-2026-10-23-marked.jpg",
+ "marked_label": "the changes",
+ "aspect": [
+  810,
+  1440
+ ],
+ "before_label": "2025-10-21",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.473168,
+  33.2720024,
+  35.516484,
+  33.3363617
+ ],
+ "ground_m": 4030,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. The yellow boxes highlight locations where visible changes in surface conditions were identified between the two satellite acquisition dates. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "places": "Inside the study area, the picture shows Yohmor, Deir Siryan, Aalmane, Zawtar El Sharqiyeh and Hamra.",
+ "places_ar": "تُظهر الصورة داخل منطقة الدراسة أراضي يحمر، دير سريان، علمان، زوطر الشرقية والحمرا.",
+ "municipalities": [
+  {
+   "pcod": "71394",
+   "ha": 312.3,
+   "name": "Yohmor",
+   "name_ar": "يحمر"
+  },
+  {
+   "pcod": "73230",
+   "ha": 286.5,
+   "name": "Deir Siryan",
+   "name_ar": "دير سريان"
+  },
+  {
+   "pcod": "73293",
+   "ha": 203.5,
+   "name": "Aalmane",
+   "name_ar": "علمان"
+  },
+  {
+   "pcod": "71367",
+   "ha": 111.6,
+   "name": "Zawtar El Sharqiyeh",
+   "name_ar": "زوطر الشرقية"
+  },
+  {
+   "pcod": "71371",
+   "ha": 62.8,
+   "name": "Hamra",
+   "name_ar": "الحمرا"
+  }
+ ],
+ "river": "assets/sector-zawtar-river.png"
+}

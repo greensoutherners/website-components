@@ -1,0 +1,25 @@
+{
+ "town": "Scene classification of the Lower Litani Valley, Khardali to Qaaqaiyet al-Jisr",
+ "before": "assets/scl-2025-10-21.png",
+ "after": "assets/scl-2026-10-23.png",
+ "aspect": [
+  1505,
+  889
+ ],
+ "before_label": "2025-10-21",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA), Level-2A scene classification, 20 m",
+ "after_source": "Copernicus Sentinel-2 (ESA), Level-2A scene classification, 20 m",
+ "bounds": [
+  35.42891,
+  33.28309,
+  35.55806,
+  33.34681
+ ],
+ "ground_m": 12000,
+ "note": "The Sentinel-2 Level-2A scene classification at its own 20 m, each pixel in the colour the Copernicus Browser gives its class. Very dark grey (#2f2f2f): topographic cast shadow; green (#00a000): vegetation; yellow (#ffe65a): not vegetated. White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "river": "assets/scl-river.png"
+}

@@ -1,0 +1,26 @@
+{
+ "title": "Yohmor, Hamra and Zawtar on the Litani, high-resolution pictures",
+ "pairs": [
+  {
+   "label": "Yohmor, 17 June 2026",
+   "src": "assets/sharp/yohmor-2026-06-17.json"
+  },
+  {
+   "label": "Yohmor and the castle, 3 September 2026",
+   "src": "assets/sharp/yohmor-and-the-castle-2026-09-03.json"
+  },
+  {
+   "label": "Yohmor and the castle, 10 September 2026",
+   "src": "assets/sharp/yohmor-and-the-castle-2026-09-10.json"
+  },
+  {
+   "label": "Zawtar El Sharqiyeh, 25 October 2026",
+   "src": "assets/sharp/zawtar-el-sharqiyeh-2026-10-25.json"
+  },
+  {
+   "label": "Hamra and Zawtar El Sharqiyeh, 25 October 2026",
+   "src": "assets/sharp/hamra-and-zawtar-el-sharqiyeh-2026-10-25.json"
+  }
+ ],
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html"
+}

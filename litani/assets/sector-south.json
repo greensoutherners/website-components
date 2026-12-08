@@ -1,0 +1,65 @@
+{
+ "town": "The Southern Riverbank and Adjacent Slopes",
+ "before": "assets/sector-south-2023-09-27.jpg",
+ "after": "assets/sector-south-2026-10-23.jpg",
+ "aspect": [
+  1386,
+  864
+ ],
+ "before_label": "2023-09-27",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA), a pre-war reference satellite acquisition",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.488,
+  33.283,
+  35.5475,
+  33.314
+ ],
+ "ground_m": 5530,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. Differences in sun angle and terrain shadow between the two dates should be taken into account. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "places": "Inside the study area, the picture shows Yohmor, Deir Siryan, Deir Mimas, Et Taibeh, Aalmane and Hamra.",
+ "places_ar": "تُظهر الصورة داخل منطقة الدراسة أراضي يحمر، دير سريان، دير ميماس، الطيبة، علمان والحمرا.",
+ "municipalities": [
+  {
+   "pcod": "71394",
+   "ha": 582.0,
+   "name": "Yohmor",
+   "name_ar": "يحمر"
+  },
+  {
+   "pcod": "73230",
+   "ha": 321.1,
+   "name": "Deir Siryan",
+   "name_ar": "دير سريان"
+  },
+  {
+   "pcod": "73167",
+   "ha": 273.9,
+   "name": "Deir Mimas",
+   "name_ar": "دير ميماس"
+  },
+  {
+   "pcod": "73232",
+   "ha": 111.5,
+   "name": "Et Taibeh",
+   "name_ar": "الطيبة"
+  },
+  {
+   "pcod": "73293",
+   "ha": 16.0,
+   "name": "Aalmane",
+   "name_ar": "علمان"
+  },
+  {
+   "pcod": "71371",
+   "ha": 6.4,
+   "name": "Hamra",
+   "name_ar": "الحمرا"
+  }
+ ],
+ "river": "assets/sector-south-river.png"
+}

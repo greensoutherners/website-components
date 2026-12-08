@@ -1,0 +1,23 @@
+{
+ "town": "Nabatieh al-Fawqa, 8 September 2026",
+ "before": "assets/sharp/nabatieh-al-fawqa-2026-09-08-before.jpg",
+ "after": "assets/sharp/nabatieh-al-fawqa-2026-09-08-after.jpg",
+ "aspect": [
+  1600,
+  2306
+ ],
+ "before_label": "2023-07-27",
+ "before_kind": "captured",
+ "after_label": "2026-09-08",
+ "after_kind": "captured",
+ "before_source": "Esri World Imagery (Maxar), before the war",
+ "after_source": "OnGeo Intelligence, 0.3 m",
+ "bounds": [
+  35.491126,
+  33.321145,
+  35.535613,
+  33.374701
+ ],
+ "ground_m": 4140,
+ "link": "https://greensoutherners.github.io/website-components/castle/index.html"
+}

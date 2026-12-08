@@ -1,0 +1,37 @@
+{
+ "town": "Environmental and Landscape Changes at Aalmane",
+ "before": "assets/sector-aalmane-2025-10-21.jpg",
+ "after": "assets/sector-aalmane-2026-10-23.jpg",
+ "before_marked": "assets/sector-aalmane-2025-10-21-marked.jpg",
+ "after_marked": "assets/sector-aalmane-2026-10-23-marked.jpg",
+ "marked_label": "the changes",
+ "aspect": [
+  810,
+  1440
+ ],
+ "before_label": "2025-10-21",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.4687914,
+  33.2906918,
+  35.4796466,
+  33.3068215
+ ],
+ "ground_m": 1010,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. The yellow boxes highlight locations where visible changes in surface conditions were identified between the two satellite acquisition dates.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "places": "Inside the study area, the picture shows Aalmane.",
+ "places_ar": "تُظهر الصورة داخل منطقة الدراسة أراضي علمان.",
+ "municipalities": [
+  {
+   "pcod": "73293",
+   "ha": 88.6,
+   "name": "Aalmane",
+   "name_ar": "علمان"
+  }
+ ]
+}

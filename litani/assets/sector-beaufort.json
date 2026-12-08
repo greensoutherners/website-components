@@ -1,0 +1,68 @@
+{
+ "town": "The Valley beneath Beaufort Castle",
+ "before": "assets/sector-beaufort-2025-10-21.jpg",
+ "after": "assets/sector-beaufort-2026-10-23.jpg",
+ "before_marked": "assets/sector-beaufort-2025-10-21-marked.jpg",
+ "after_marked": "assets/sector-beaufort-2026-10-23-marked.jpg",
+ "marked_label": "the changes",
+ "aspect": [
+  810,
+  1440
+ ],
+ "before_label": "2025-10-21",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.5078401,
+  33.2794614,
+  35.5511599,
+  33.3438207
+ ],
+ "ground_m": 4030,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. The yellow boxes highlight locations where visible changes in surface conditions were identified between the two satellite acquisition dates. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "places": "Inside the study area, the picture shows Yohmor, Deir Mimas, Arnoun, Al-Qlaiaah, Deir Siryan and Et Taibeh.",
+ "places_ar": "تُظهر الصورة داخل منطقة الدراسة أراضي يحمر، دير ميماس، أرنون، القليعة، دير سريان والطيبة.",
+ "municipalities": [
+  {
+   "pcod": "71394",
+   "ha": 425.3,
+   "name": "Yohmor",
+   "name_ar": "يحمر"
+  },
+  {
+   "pcod": "73167",
+   "ha": 301.1,
+   "name": "Deir Mimas",
+   "name_ar": "دير ميماس"
+  },
+  {
+   "pcod": "71377",
+   "ha": 293.0,
+   "name": "Arnoun",
+   "name_ar": "أرنون"
+  },
+  {
+   "pcod": "73151",
+   "ha": 288.9,
+   "name": "Al-Qlaiaah",
+   "name_ar": "القليعة"
+  },
+  {
+   "pcod": "73230",
+   "ha": 131.6,
+   "name": "Deir Siryan",
+   "name_ar": "دير سريان"
+  },
+  {
+   "pcod": "73232",
+   "ha": 111.5,
+   "name": "Et Taibeh",
+   "name_ar": "الطيبة"
+  }
+ ],
+ "river": "assets/sector-beaufort-river.png"
+}

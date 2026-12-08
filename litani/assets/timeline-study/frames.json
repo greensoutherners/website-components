@@ -1,0 +1,70 @@
+{
+ "town": "The Lower Litani Valley from Khardali to Qaaqaiyet al-Jisr",
+ "title": "Monthly Sentinel-2 Observations of the Lower Litani Valley",
+ "size": 1200,
+ "frames": [
+  {
+   "d": "2025-10-31",
+   "f": "20251031.jpg"
+  },
+  {
+   "d": "2025-11-27",
+   "f": "20251127.jpg"
+  },
+  {
+   "d": "2025-12-17",
+   "f": "20251217.jpg"
+  },
+  {
+   "d": "2026-01-04",
+   "f": "20260104.jpg"
+  },
+  {
+   "d": "2026-02-28",
+   "f": "20260228.jpg"
+  },
+  {
+   "d": "2026-03-17",
+   "f": "20260317.jpg"
+  },
+  {
+   "d": "2026-04-29",
+   "f": "20260429.jpg"
+  },
+  {
+   "d": "2026-05-09",
+   "f": "20260509.jpg"
+  },
+  {
+   "d": "2026-06-05",
+   "f": "20260605.jpg"
+  },
+  {
+   "d": "2026-07-28",
+   "f": "20260728.jpg"
+  },
+  {
+   "d": "2026-08-24",
+   "f": "20260824.jpg"
+  },
+  {
+   "d": "2026-09-16",
+   "f": "20260916.jpg"
+  },
+  {
+   "d": "2026-10-23",
+   "f": "20261023.jpg"
+  }
+ ],
+ "source": "Copernicus Sentinel-2 L1C (ESA), true colour, 10 m",
+ "bounds": [
+  35.42891,
+  33.2609761,
+  35.55806,
+  33.3689021
+ ],
+ "ground_m": 12000,
+ "card_note": "The clearest Sentinel-2 pass of each month over the study area, October 2025 to October 2026, about 12 km across. White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "river": "river.png"
+}

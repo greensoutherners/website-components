@@ -1,0 +1,28 @@
+{
+ "title": "Zawtar El Sharqiyeh: Comparative Satellite Imagery, June 2023 and October 2026",
+ "subtitle": "16 June 2023, with a band of 29 August 2022 across the river, and 25 October 2026, about 2560 m across",
+ "town": "Zawtar El Sharqiyeh",
+ "before": "assets/zawtar-sharp-before.jpg",
+ "after": "assets/zawtar-sharp-after.jpg",
+ "aspect": [
+  1562,
+  1578
+ ],
+ "before_label": "2023-06-16",
+ "before_kind": "captured",
+ "before_text": "16 Jun 2023, river band 29 Aug 2022",
+ "after_label": "2026-10-25",
+ "after_kind": "captured",
+ "before_source": "Esri World Imagery, GeoEye-1 (Maxar, now Vantor): 16 June 2023 at 0.46 m, served by Esri at 0.3 m (0.6 m along the southern edge), with a band of 29 August 2022 (0.46 m, served at 0.3 m) across the river",
+ "after_source": "OnGeo Intelligence, 0.3 m",
+ "bounds": [
+  35.4618311,
+  33.3093998,
+  35.4894167,
+  33.3326802
+ ],
+ "ground_m": 2560,
+ "note": "The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "river": "assets/zawtar-sharp-river.png"
+}

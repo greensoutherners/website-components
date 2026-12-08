@@ -1,0 +1,28 @@
+{
+ "town": "Beaufort Castle and its villages",
+ "before": "assets/area-2025-11-27.jpg",
+ "after": "assets/area-2026-11-30.jpg",
+ "before_marked": "assets/area-2025-11-27-marked.jpg",
+ "after_marked": "assets/area-2026-11-30-marked.jpg",
+ "marked_label": "the destroyed buildings",
+ "aspect": [
+  1800,
+  1800
+ ],
+ "before_label": "2025-11-27",
+ "before_kind": "captured",
+ "after_label": "2026-11-30",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.443835,
+  33.27161,
+  35.581165,
+  33.386352
+ ],
+ "ground_m": 12760,
+ "note": "Red: buildings destroyed. Violet: the ground that turned pale beside the castle between the passes of 28 July and 2 August 2026. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/castle/index.html",
+ "river": "assets/area-river.png"
+}

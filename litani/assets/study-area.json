@@ -1,0 +1,25 @@
+{
+ "town": "The Lower Litani Valley from Khardali to Qaaqaiyet al-Jisr",
+ "before": "assets/study-area-2023-09-27.jpg",
+ "after": "assets/study-area-2026-10-23.jpg",
+ "aspect": [
+  1505,
+  889
+ ],
+ "before_label": "2023-09-27",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA), a pre-war reference satellite acquisition",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.42891,
+  33.28309,
+  35.55806,
+  33.34681
+ ],
+ "ground_m": 12000,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. Differences in sun angle and terrain shadow between the two dates should be taken into account. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "river": "assets/study-area-river.png"
+}

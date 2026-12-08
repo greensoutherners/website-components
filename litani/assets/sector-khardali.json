@@ -1,0 +1,53 @@
+{
+ "town": "The Khardali to Beaufort Castle Sector",
+ "before": "assets/sector-khardali-2023-09-27.jpg",
+ "after": "assets/sector-khardali-2026-10-23.jpg",
+ "aspect": [
+  815,
+  1297
+ ],
+ "before_label": "2023-09-27",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA), a pre-war reference satellite acquisition",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.5225,
+  33.308,
+  35.5575,
+  33.3545
+ ],
+ "ground_m": 3250,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. Differences in sun angle and terrain shadow between the two dates should be taken into account. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "places": "Inside the study area, the picture shows Al-Qlaiaah, Arnoun, Yohmor and Deir Mimas.",
+ "places_ar": "تُظهر الصورة داخل منطقة الدراسة أراضي القليعة، أرنون، يحمر ودير ميماس.",
+ "municipalities": [
+  {
+   "pcod": "73151",
+   "ha": 317.2,
+   "name": "Al-Qlaiaah",
+   "name_ar": "القليعة"
+  },
+  {
+   "pcod": "71377",
+   "ha": 293.0,
+   "name": "Arnoun",
+   "name_ar": "أرنون"
+  },
+  {
+   "pcod": "71394",
+   "ha": 118.3,
+   "name": "Yohmor",
+   "name_ar": "يحمر"
+  },
+  {
+   "pcod": "73167",
+   "ha": 76.4,
+   "name": "Deir Mimas",
+   "name_ar": "دير ميماس"
+  }
+ ],
+ "river": "assets/sector-khardali-river.png"
+}

@@ -1,0 +1,59 @@
+{
+ "town": "Downstream of Zawtar",
+ "before": "assets/sector-downstream-2023-09-27.jpg",
+ "after": "assets/sector-downstream-2026-10-23.jpg",
+ "aspect": [
+  1223,
+  893
+ ],
+ "before_label": "2023-09-27",
+ "before_kind": "captured",
+ "after_label": "2026-10-23",
+ "after_kind": "captured",
+ "before_source": "Copernicus Sentinel-2 (ESA), a pre-war reference satellite acquisition",
+ "after_source": "Copernicus Sentinel-2 (ESA)",
+ "bounds": [
+  35.43,
+  33.293,
+  35.4825,
+  33.325
+ ],
+ "ground_m": 4880,
+ "note": "White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. Differences in sun angle and terrain shadow between the two dates should be taken into account. The Litani River button under the picture draws the river in blue.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html",
+ "places": "Inside the study area, the picture shows Aalmane, Zawtar El Sharqiyeh, Zawtar El Gharbiyeh, Qaaqaiyet al-Jisr and Froun.",
+ "places_ar": "تُظهر الصورة داخل منطقة الدراسة أراضي علمان، زوطر الشرقية، زوطر الغربية، قعقعية الجسر وفرون.",
+ "municipalities": [
+  {
+   "pcod": "73293",
+   "ha": 463.8,
+   "name": "Aalmane",
+   "name_ar": "علمان"
+  },
+  {
+   "pcod": "71367",
+   "ha": 219.0,
+   "name": "Zawtar El Sharqiyeh",
+   "name_ar": "زوطر الشرقية"
+  },
+  {
+   "pcod": "71364",
+   "ha": 213.6,
+   "name": "Zawtar El Gharbiyeh",
+   "name_ar": "زوطر الغربية"
+  },
+  {
+   "pcod": "71381",
+   "ha": 84.0,
+   "name": "Qaaqaiyet al-Jisr",
+   "name_ar": "قعقعية الجسر"
+  },
+  {
+   "pcod": "72276",
+   "ha": 8.6,
+   "name": "Froun",
+   "name_ar": "فرون"
+  }
+ ],
+ "river": "assets/sector-downstream-river.png"
+}

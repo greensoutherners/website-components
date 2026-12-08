@@ -1,0 +1,300 @@
+{
+ "generated_at": "2026-12-08T22:58:14+00:00",
+ "source": "Green Southerners - South Lebanon OSINT corpus",
+ "war_start": "2023-10-08",
+ "published_from": "2026-03-01",
+ "published_to": "2026-10-14",
+ "periods": [
+  {
+   "from": "2026-03-01",
+   "to": "2026-10-14",
+   "label": "War of 2026"
+  }
+ ],
+ "types": [
+  {
+   "code": "BRN",
+   "slug": "fires",
+   "label": "Fires",
+   "label_ar": "الحرائق",
+   "frozen": false,
+   "dims": [
+    {
+     "column": "fire_cause_id",
+     "label": "Cause",
+     "kind": "lookup"
+    },
+    {
+     "column": "shown_as",
+     "label": "Link to an attack",
+     "kind": "expr"
+    },
+    {
+     "column": "on_tree_covered_ground",
+     "label": "On tree-covered ground",
+     "kind": "enum"
+    },
+    {
+     "column": "in_protected_area",
+     "label": "Inside a protected area",
+     "kind": "enum"
+    },
+    {
+     "column": "in_key_biodiversity_area",
+     "label": "Inside a Key Biodiversity Area",
+     "kind": "enum"
+    },
+    {
+     "column": "in_yellow_zone",
+     "label": "Inside the yellow-line zone",
+     "kind": "enum"
+    }
+   ],
+   "measures": [
+    {
+     "key": "area_ha",
+     "label": "Burned area",
+     "unit": "ha"
+    }
+   ]
+  },
+  {
+   "code": "WPB",
+   "slug": "phosphorus",
+   "label": "White Phosphorus",
+   "label_ar": "الفوسفور الأبيض",
+   "frozen": false,
+   "dims": [
+    {
+     "column": "geolocated",
+     "label": "Geolocated",
+     "kind": "expr"
+    }
+   ],
+   "measures": [
+    {
+     "key": "shells",
+     "label": "Shells reported",
+     "unit": "count"
+    }
+   ]
+  },
+  {
+   "code": "DET",
+   "slug": "detonations",
+   "label": "Detonations and Demolitions",
+   "label_ar": "التفجيرات والهدم",
+   "frozen": false,
+   "dims": [
+    {
+     "column": "whole_town_operation",
+     "label": "Whole-town operation",
+     "kind": "bool"
+    },
+    {
+     "column": "cultural_site_affected",
+     "label": "Cultural site affected",
+     "kind": "enum"
+    }
+   ],
+   "measures": [
+    {
+     "key": "detonations",
+     "label": "Detonations reported",
+     "unit": "count"
+    }
+   ]
+  }
+ ],
+ "attribution": {
+  "boundaries": {
+   "title": "Administrative boundaries (COD-AB)",
+   "org": "UN OCHA Lebanon / Central Administration of Statistics",
+   "license": "Creative Commons Attribution (CC BY)",
+   "url": "https://data.humdata.org/dataset/cod-ab-lbn"
+  },
+  "villages": {
+   "title": "Locality points and approximate territories",
+   "org": "Central Administration of Statistics (Lebanon) / OCHA Lebanon",
+   "license": "CC BY",
+   "url": "https://data.humdata.org/"
+  },
+  "fires": {
+   "title": "Active fire detections",
+   "org": "NASA FIRMS (VIIRS S-NPP, NOAA-20, MODIS)",
+   "license": "Public domain",
+   "url": "https://firms.modaps.eosdis.nasa.gov/"
+  },
+  "burnt_areas": {
+   "title": "Burnt area polygons",
+   "org": "Copernicus EFFIS, European Commission",
+   "license": "Copernicus terms",
+   "url": "https://effis.jrc.ec.europa.eu/"
+  },
+  "imagery": {
+   "title": "Satellite imagery",
+   "org": "Copernicus Sentinel-2, European Space Agency",
+   "license": "Copernicus terms",
+   "url": "https://dataspace.copernicus.eu/"
+  },
+  "sharp_imagery": {
+   "title": "High-resolution satellite pictures (0.3 m)",
+   "org": "OnGeo Intelligence",
+   "license": "purchased imagery reports, reused with credit",
+   "url": "https://ongeo-intelligence.com/services/satellite-imagery-report-ongeo-intelligence"
+  },
+  "archive_imagery": {
+   "title": "Archive and base-map satellite pictures",
+   "org": "Esri World Imagery and its Wayback archive, by Esri, Maxar, Earthstar Geographics and the GIS User Community",
+   "license": "Esri terms of use",
+   "url": "https://livingatlas.arcgis.com/wayback/"
+  },
+  "land_cover": {
+   "title": "Land cover 2025",
+   "org": "Impact Observatory, Microsoft and Esri",
+   "license": "CC BY 4.0",
+   "url": "https://www.arcgis.com/home/item.html?id=cfcb7609de5f478eb7666240902d4d3d"
+  },
+  "basemap": {
+   "title": "Base map tiles",
+   "org": "Esri, HERE, Garmin / OpenStreetMap contributors",
+   "license": "Esri terms / ODbL",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ },
+ "files": {
+  "geo/burned.geojson": 76853,
+  "geo/earthworks.geojson": 135627,
+  "geo/ecosystem.geojson": 7424,
+  "geo/landmarks.geojson": 898,
+  "geo/lebanon.geojson": 20665,
+  "geo/litani.geojson": 14459,
+  "geo/municipalities.geojson": 1796594,
+  "geo/places.geojson": 3667,
+  "geo/riverbank_unconfirmed.geojson": 22724,
+  "geo/study_area.geojson": 11558,
+  "geo/towns.geojson": 191574,
+  "geo/water.geojson": 26357,
+  "geo/zones.geojson": 11185,
+  "layers/vegetation-index-2024-2025.png": 23683,
+  "layers/vegetation-index-2025-2026.png": 137392,
+  "stats/detonations.json": 4442,
+  "stats/fires.json": 5199,
+  "stats/phosphorus.json": 2848,
+  "stories/litani.json": 14926,
+  "studio/index.json": 5910,
+  "villages.json": 5335
+ },
+ "notes": [
+  "No figure on this site is summed across incident types. The corpus does not collect every type of attack, so a combined total would imply a completeness it cannot claim.",
+  "Records marked duplicated are excluded from every count.",
+  "The site publishes statistics, never records: counts by week, by municipality (the one that holds each record's published location) and by recorded details such as a fire's cause. The records are available from Green Southerners on request."
+ ],
+ "places": [
+  "71364",
+  "71367",
+  "71371",
+  "71377",
+  "71381",
+  "71394",
+  "72276",
+  "73151",
+  "73167",
+  "73230",
+  "73232",
+  "73293"
+ ],
+ "counted_by": "published_location",
+ "fires_shown_as": [
+  "attack",
+  "yellow_zone"
+ ],
+ "layers": [
+  {
+   "id": "study_area",
+   "file": "geo/study_area.geojson",
+   "label": "Study area: the Lower Litani Valley from Khardali to Qaaqaiyet al-Jisr",
+   "legend": "the study area",
+   "credit": "the Litani from Khardali bridge to Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it; Green Southerners, from the river in OpenStreetMap (HDX)",
+   "source": "The study area: Green Southerners, from the Litani in OpenStreetMap (HDX).",
+   "kind": "line",
+   "color": "#ffffff",
+   "halo": "rgba(20,22,20,0.8)",
+   "width": 2.2,
+   "on": true
+  },
+  {
+   "id": "earthworks",
+   "file": "geo/earthworks.geojson",
+   "label": "Road construction and earthworks",
+   "legend": "road construction and earthworks",
+   "credit": "new, widened or resurfaced roads and tracks, earthworks and bulldozed ground in the study area, made between 1 March and 14 October 2026, and shapes the pictures do not place in the period, by kind (between a picture before 1 March and one after it: new road (drawn as a line) 6, road through razed ground (given apart, not counted as road) 3; between one before 14 October and one after it: new road (drawn as a line) 4, new road (drawn as an area) 3), each dated where its pictures allow (no date on: new road (drawn as a line) 6, road through razed ground (given apart, not counted as road) 3) and confirmed by independent checks on pictures except 3 shapes traced on Sentinel-2 and checked by eye and 5 pieces of road drawn on along the lines the confirmed roads were detected on, not confirmed piece by piece; the earthworks along the river's banks are drawn whole from Khardali to Qaaqaiyet al-Jisr (17.7 km, 8.0 km of it confirmed by the checks, the rest dashed), each stretch on its own dates where its pictures give them; the cleared ground no confirmed drawing holds, traced on Sentinel-2, is dated by its first strokes and drawn at its extent of 23 October 2026, after the period; it last grew between 23 September 2026 and 23 October 2026; Green Southerners",
+   "source": "Road construction and earthworks: Green Southerners, read on sharp pictures (OnGeo, Esri) and on Copernicus Sentinel-2.",
+   "before_war": "4 stretches of the earthworks along the river's banks, first seen before it and 9 shapes of road construction and earthworks drawn between a picture before 1 March 2026 and one after it, which the pictures do not place in the war",
+   "kind": "fill",
+   "color": "#ffd400",
+   "width": 2.2,
+   "opacity": 0.45,
+   "on": true
+  },
+  {
+   "id": "riverbank_unconfirmed",
+   "file": "geo/riverbank_unconfirmed.geojson",
+   "label": "The line along the river's banks the checks did not confirm",
+   "legend": "the line along the river's banks where the checks saw no earthwork",
+   "credit": "34 stretches, 9.7 km, of the line traced along the river's banks from Khardali to Qaaqaiyet al-Jisr where the checks saw no earthwork, or saw one on less than a quarter of the stretch, or did not agree; drawn dashed to keep the line whole, and never counted; 3 of them dated before 1 March 2026; 20 with no date; Green Southerners",
+   "source": "The line along the river's banks: Green Southerners, traced on Copernicus Sentinel-2 and checked on dated pictures.",
+   "before_war": "3 stretches of the dashed line along the river's banks the checks did not confirm, dated before it and 20 stretches of that line with no date",
+   "kind": "line",
+   "color": "#ffd400",
+   "halo": "rgba(20,22,20,0.75)",
+   "width": 1.6,
+   "dash": [
+    2,
+    1.6
+   ],
+   "on": true
+  },
+  {
+   "id": "vegetation_2024_2025",
+   "file": "layers/vegetation-index-2024-2025.png",
+   "label": "Vegetation index decline, October 2024 to October 2025",
+   "legend": "vegetation index decline, October 2024 to October 2025",
+   "credit": "where the vegetation index (NDVI) fell by more than 0.21 between 21 October 2024 and 16 October 2025, in orange; Green Southerners, from Copernicus Sentinel-2 (ESA)",
+   "source": "Vegetation index decline: Green Southerners, from Copernicus Sentinel-2 (ESA).",
+   "before_war": "the vegetation index decline of October 2024 to October 2025, which ends before it",
+   "kind": "image",
+   "bounds": [
+    35.43052,
+    33.28444,
+    35.55645,
+    33.34546
+   ],
+   "color": "#f76707",
+   "opacity": 0.9,
+   "on": false
+  },
+  {
+   "id": "vegetation_2025_2026",
+   "file": "layers/vegetation-index-2025-2026.png",
+   "label": "Vegetation index decline, October 2025 to October 2026",
+   "legend": "vegetation index decline, October 2025 to October 2026",
+   "credit": "where the vegetation index (NDVI) fell by more than 0.21 between 16 October 2025 and 23 October 2026, in orange; Green Southerners, from Copernicus Sentinel-2 (ESA)",
+   "source": "Vegetation index decline: Green Southerners, from Copernicus Sentinel-2 (ESA).",
+   "before_war": "the vegetation index decline of October 2025 to October 2026, which begins before it",
+   "kind": "image",
+   "bounds": [
+    35.43052,
+    33.28444,
+    35.55645,
+    33.34546
+   ],
+   "color": "#f76707",
+   "opacity": 0.9,
+   "on": false
+  }
+ ],
+ "on": [
+  "river"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "town": "The Lower Litani, Khardali bridge to Qaaqaiyet al-Jisr bridge",
+ "title": "Where the vegetation index fell, year on year",
+ "subtitle": "The study area, the same scenes and the same threshold as the Esri maps",
+ "before": "assets/vegetation-index-2024-2025.jpg",
+ "after": "assets/vegetation-index-2025-2026.jpg",
+ "aspect": [
+  1600,
+  928
+ ],
+ "before_label": "2025-10-16",
+ "before_kind": "period",
+ "before_text": "Oct 2024 to Oct 2025",
+ "after_label": "2026-10-23",
+ "after_kind": "period",
+ "after_text": "Oct 2025 to Oct 2026",
+ "before_source": "Copernicus Sentinel-2 (ESA), Level-2A, tile T36SYB, 21 October 2024 and 16 October 2025",
+ "after_source": "Copernicus Sentinel-2 (ESA), Level-2A, tile T36SYB, 16 October 2025 and 23 October 2026",
+ "bounds": [
+  35.43052,
+  33.28444,
+  35.55645,
+  33.34546
+ ],
+ "ground_m": 11710,
+ "note": "Orange: 10 m pixels inside the study area where the normalised difference vegetation index, NDVI = (B8 - B4) / (B8 + B4), fell by more than 0.21 between the two days, the index and threshold of the Esri maps; cloud, cloud shadow and water on either day are left out. White line: the study area, the Litani between Khardali bridge and Qaaqaiyet al-Jisr bridge and 1 km of ground either side of it. Background: the later day in grey. Imagery: Copernicus Sentinel-2 (ESA), Level-2A, processed on Google Earth Engine.",
+ "link": "https://greensoutherners.github.io/website-components/litani/index.html"
+}
