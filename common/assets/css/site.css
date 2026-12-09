@@ -775,17 +775,19 @@ button.btn.primary:hover { filter: brightness(1.07); }
 
 .swipe-handle:focus-visible { outline: 2px solid var(--series-1); outline-offset: 3px; }
 
-/* The dates sit at the top: at the bottom they hid the changes the pictures
-   show, which on the river pictures lie low in the frame. */
+/* The dates sit in a bar above the picture, never on it: at the bottom and then
+   at the top of the picture they hid changes it shows (2026-12-09). The bar is as
+   wide as the picture, so each date stands over its own side. */
 .swipe-labels {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  right: 12px;
   display: flex;
   justify-content: space-between;
-  z-index: 4;
-  pointer-events: none;
+  gap: 8px;
+  width: 100%;
+  margin: 0 auto 6px;
+}
+.swipe-labels.swipe-labels-shaped {
+  --swipe-h: 82vh;
+  width: min(100%, calc(var(--swipe-h) * var(--ar, 1)));
 }
 
 .swipe-labels span {
@@ -1103,6 +1105,8 @@ body.embed .lapse-stage { max-height: var(--fit-h, 90vh); }
 body.embed .lapse-stage,
 body.embed .swipe:not(.swipe-shaped) { width: min(100%, var(--fit-h, 90vh)); }
 body.embed .swipe.swipe-shaped { --swipe-h: var(--fit-h, calc(100vh - 290px)); max-height: var(--swipe-h); }
+body.embed .swipe-labels:not(.swipe-labels-shaped) { width: min(100%, var(--fit-h, 90vh)); }
+body.embed .swipe-labels.swipe-labels-shaped { --swipe-h: var(--fit-h, calc(100vh - 290px)); }
 /* the player's buttons under its picture, never so narrow that they wrap */
 body.embed .lapse-bar { width: min(100%, max(var(--fit-h, 100%), 480px)); margin-inline: auto; }
 /* A picture set on a phone: its buttons on one row that scrolls sideways, so the

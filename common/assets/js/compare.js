@@ -84,7 +84,10 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true, river = 
   // A side is a day (captured, or an archive's release), or a period a change
   // map covers: then the pair names it itself (before_text, after_text).
   const kindWord = (kind, fallback) => (kind === 'period' ? 'change over the period' : kind === 'release' ? 'archive release' : kind === 'captured' ? 'captured' : fallback);
-  const labels = el('div', { class: 'swipe-labels' }, [
+  // The dates sit in a bar above the picture, never on it: on the picture they hid
+  // the changes it shows wherever those lay under a corner (the user, 2026-12-09).
+  // The bar takes the picture's width, so each date stands over its own side.
+  const labels = el('div', { class: `swipe-labels${frame.classList.contains('swipe-shaped') ? ' swipe-labels-shaped' : ''}` }, [
     el('span', { class: 'before' }, [
       el('b', { text: pair.before_text || dateLabel(pair.before_label) }),
       el('i', { text: kindWord(pair.before_kind, 'captured') }),
@@ -94,11 +97,12 @@ export function swipe(host, pair, { base, startAt = 0.5, marked = true, river = 
       el('i', { text: kindWord(pair.after_kind, 'archive release') }),
     ]),
   ]);
+  if (frame.classList.contains('swipe-shaped')) labels.style.setProperty('--ar', frame.style.getPropertyValue('--ar'));
 
   const loading = el('div', { class: 'swipe-loading', text: 'Loading the pictures…' });
 
-  frame.append(beforeImg, ...(hasMarks ? [marks[0]] : []), afterWrap, ...(riverImg ? [riverImg] : []), handle, labels, loading);
-  host.replaceChildren(frame);
+  frame.append(beforeImg, ...(hasMarks ? [marks[0]] : []), afterWrap, ...(riverImg ? [riverImg] : []), handle, loading);
+  host.replaceChildren(labels, frame);
 
   let loaded = 0;
   const done = () => {
