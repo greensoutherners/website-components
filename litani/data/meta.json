@@ -164,6 +164,12 @@
  },
  "files": {
   "geo/burned.geojson": 76853,
+  "geo/canal800_completed.geojson": 12958,
+  "geo/canal800_completed_zone.geojson": 2076,
+  "geo/canal800_remaining.geojson": 13593,
+  "geo/canal800_suspended_war.geojson": 5723,
+  "geo/canal800_under_construction.geojson": 5037,
+  "geo/canal800_yellow_line.geojson": 4824,
   "geo/earthworks.geojson": 135627,
   "geo/ecosystem.geojson": 7424,
   "geo/landmarks.geojson": 898,
@@ -253,6 +259,92 @@
     2,
     1.6
    ],
+   "on": true
+  },
+  {
+   "id": "canal800_completed",
+   "file": "geo/canal800_completed.geojson",
+   "label": "Canal 800: completed works",
+   "legend": "Canal 800, completed works",
+   "credit": "11 lines, 36.4 km, traced from the Canal 800 project's map of the completed and remaining works within the area of the Yellow Line, May 2026, and placed on the ground by the map's municipal boundaries (about 30 m root mean square); Green Southerners",
+   "source": "Canal 800 works: the project's map of May 2026, traced and placed by Green Southerners.",
+   "kind": "line",
+   "color": "#7d97ff",
+   "halo": "rgba(20,22,20,0.7)",
+   "width": 1.8,
+   "on": true
+  },
+  {
+   "id": "canal800_under_construction",
+   "file": "geo/canal800_under_construction.geojson",
+   "label": "Canal 800: works under construction",
+   "legend": "Canal 800, works under construction",
+   "credit": "7 lines, 11.2 km, traced from the Canal 800 project's map of the completed and remaining works within the area of the Yellow Line, May 2026, and placed on the ground by the map's municipal boundaries (about 30 m root mean square); Green Southerners",
+   "source": "Canal 800 works: the project's map of May 2026, traced and placed by Green Southerners.",
+   "kind": "line",
+   "color": "#22c55e",
+   "halo": "rgba(20,22,20,0.7)",
+   "width": 2.4,
+   "on": true
+  },
+  {
+   "id": "canal800_suspended_war",
+   "file": "geo/canal800_suspended_war.geojson",
+   "label": "Canal 800: remaining works suspended due to the war",
+   "legend": "Canal 800, remaining works suspended due to the war",
+   "credit": "9 lines, 12.6 km, traced from the Canal 800 project's map of the completed and remaining works within the area of the Yellow Line, May 2026, and placed on the ground by the map's municipal boundaries (about 30 m root mean square); Green Southerners",
+   "source": "Canal 800 works: the project's map of May 2026, traced and placed by Green Southerners.",
+   "kind": "line",
+   "color": "#15803d",
+   "halo": "rgba(20,22,20,0.7)",
+   "width": 2.4,
+   "dash": [
+    2,
+    1.2
+   ],
+   "on": true
+  },
+  {
+   "id": "canal800_remaining",
+   "file": "geo/canal800_remaining.geojson",
+   "label": "Canal 800: remaining works",
+   "legend": "Canal 800, remaining works",
+   "credit": "21 lines, 31.1 km, traced from the Canal 800 project's map of the completed and remaining works within the area of the Yellow Line, May 2026, and placed on the ground by the map's municipal boundaries (about 30 m root mean square); Green Southerners",
+   "source": "Canal 800 works: the project's map of May 2026, traced and placed by Green Southerners.",
+   "kind": "line",
+   "color": "#ef4444",
+   "halo": "rgba(20,22,20,0.7)",
+   "width": 2.4,
+   "on": true
+  },
+  {
+   "id": "canal800_yellow_line",
+   "file": "geo/canal800_yellow_line.geojson",
+   "label": "The Yellow Line as the Canal 800 map draws it",
+   "legend": "the Yellow Line as the Canal 800 map draws it",
+   "credit": "1 line, 115.3 km, traced from the Canal 800 project's map of the completed and remaining works within the area of the Yellow Line, May 2026, and placed on the ground by the map's municipal boundaries (about 30 m root mean square); Green Southerners",
+   "source": "Canal 800 works: the project's map of May 2026, traced and placed by Green Southerners.",
+   "kind": "line",
+   "color": "#ffb000",
+   "halo": "rgba(20,22,20,0.7)",
+   "width": 1.4,
+   "dash": [
+    4,
+    2
+   ],
+   "on": true
+  },
+  {
+   "id": "canal800_completed_zone",
+   "file": "geo/canal800_completed_zone.geojson",
+   "label": "Canal 800: completed works inside the Yellow Line area",
+   "legend": "Canal 800, completed works inside the Yellow Line area",
+   "credit": "1 line, 7.3 km, traced from the Canal 800 project's map of the completed and remaining works within the area of the Yellow Line, May 2026, and placed on the ground by the map's municipal boundaries (about 30 m root mean square); Green Southerners",
+   "source": "Canal 800 works: the project's map of May 2026, traced and placed by Green Southerners.",
+   "kind": "line",
+   "color": "#1f4fff",
+   "halo": "rgba(20,22,20,0.7)",
+   "width": 3.2,
    "on": true
   },
   {
