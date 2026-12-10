@@ -1,16 +1,16 @@
 {
  "town": "From Et Taibeh down to the Litani",
- "before": "assets/taibeh-road-2023-09-27.jpg",
+ "before": "assets/taibeh-road-2025-10-21.jpg",
  "after": "assets/taibeh-road-2026-10-23.jpg",
  "aspect": [
   1090,
   1091
  ],
- "before_label": "2023-09-27",
+ "before_label": "2025-10-21",
  "before_kind": "captured",
  "after_label": "2026-10-23",
  "after_kind": "captured",
- "before_source": "Copernicus Sentinel-2 (ESA), a pre-war reference satellite acquisition",
+ "before_source": "Copernicus Sentinel-2 (ESA)",
  "after_source": "Copernicus Sentinel-2 (ESA)",
  "bounds": [
   35.4991,
